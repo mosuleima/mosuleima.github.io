@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Suleiman | Electrical Engineer</title>
+<meta name="description" content="Mohammad Suleiman, Electrical Engineer (B.Sc., Technion 2026). Analog and mixed-signal IC design, layout and verification.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #ffffff;
+    --ink: #1a1d24;
+    --muted: #59606e;
+    --rule: #e2e5eb;
+    --metal: #1f4fd6;
+    --metal-soft: #eef2fd;
+    --well: #16181d;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: var(--metal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--metal); outline-offset: 3px; }
+  img { max-width: 100%; display: block; }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--rule); }
+  .hero-grid { display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: center; }
+  .hero h1 { font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 14px; }
+  .hero .role { font-size: 21px; color: var(--ink); margin: 0 0 18px; max-width: 34em; }
+  .hero .seeking { color: var(--muted); margin: 0 0 28px; max-width: 38em; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 6px; font-weight: 500;
+    text-decoration: none; border: 1px solid var(--metal);
+  }
+  .btn.primary { background: var(--metal); color: #fff; }
+  .btn.primary:hover { background: #1940b0; }
+  .btn.ghost { color: var(--metal); background: transparent; }
+  .btn.ghost:hover { background: var(--metal-soft); }
+  .contact-line { margin-top: 20px; color: var(--muted); font-size: 15px; }
+  .contact-line a { color: var(--muted); }
+
+  .silicon { margin: 0; }
+  .silicon img { border-radius: 4px; background: var(--well); width: 100%; height: auto; }
+  .silicon figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+  /* Sections */
+  section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
+  h2 { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 28px; }
+  h3 { font-size: 20px; font-weight: 600; margin: 0 0 4px; line-height: 1.3; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+  p { margin: 0 0 12px; max-width: 40em; }
+
+  /* Projects */
+  .project { display: grid; grid-template-columns: 380px 1fr; gap: 32px; padding: 28px 0; border-top: 1px solid var(--rule); }
+  .project:first-of-type { border-top: 0; padding-top: 0; }
+  .project .shot { background: var(--well); border-radius: 4px; overflow: hidden; align-self: start; }
+  .project .shot img { width: 100%; height: 230px; object-fit: cover; }
+  .project .shot.light { background: #fff; border: 1px solid var(--rule); }
+  .project .shot.light img { object-fit: contain; }
+  .project ul { margin: 0 0 12px; padding-left: 20px; max-width: 40em; }
+  .project li { margin-bottom: 4px; }
+  .tools { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
+  .project.text-only { grid-template-columns: 1fr; }
+
+  /* Experience & education */
+  .entry { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 18px 0; border-top: 1px solid var(--rule); }
+  .entry:first-of-type { border-top: 0; padding-top: 0; }
+  .entry .when { color: var(--muted); font-size: 15px; padding-top: 3px; }
+  .entry ul { margin: 6px 0 0; padding-left: 20px; max-width: 40em; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 200px 1fr; gap: 10px 24px; margin: 0; }
+  .skills dt { font-weight: 500; }
+  .skills dd { margin: 0; color: var(--ink); }
+
+  footer { padding: 48px 0 64px; }
+  footer p { max-width: none; }
+
+  @media (max-width: 820px) {
+    .hero { padding: 40px 0 40px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    .hero h1 { font-size: 38px; }
+    .hero .role { font-size: 19px; }
+    .silicon { max-width: 220px; }
+    .project { grid-template-columns: 1fr; gap: 16px; }
+    .project .shot img { height: 200px; }
+    .entry, .skills { grid-template-columns: 1fr; gap: 4px; }
+    .skills dd { margin-bottom: 12px; }
+    section { padding: 40px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Mohammad Suleiman</h1>
+      <p class="role">Electrical engineer, B.Sc. Technion 2026. I design analog and mixed-signal circuits from schematic to layout and post-layout simulation, and verify RTL with SVA and JasperGold.</p>
+      <p class="seeking">Looking for a junior role in Israel in physical design, design verification, DFT, analog/mixed-signal IC design, or hardware validation and test.</p>
+      <div class="actions">
+        <a class="btn primary" href="Mohammad_Suleiman_CV.pdf" download>Download CV</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/mohammad-suleiman-128014279/">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/mosuleima">GitHub</a>
+        <a class="btn ghost" href="mailto:admohammadsul@gmail.com">Email</a>
+      </div>
+      <p class="contact-line">Mashhad, Israel. <a href="mailto:admohammadsul@gmail.com">admohammadsul@gmail.com</a>, <a href="tel:+972548179019">+972-54-817-9019</a></p>
+    </div>
+    <figure class="silicon">
+      <img src="images/hero-layout.jpg" width="461" height="587" alt="Full-custom layout of the level shifter from my 180nm charge-pump design in Cadence Virtuoso">
+      <figcaption>Level shifter layout from my 180nm charge-pump design.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <a class="shot" href="https://github.com/mosuleima/cmos-charge-pump-voltage-doubler"><img src="images/charge-pump.jpg" alt="Full layout of the charge-pump voltage doubler with a clean LVS result"></a>
+      <div>
+        <h3>180nm CMOS charge-pump voltage doubler</h3>
+        <p class="meta">Technion VLSI Lab, two-person team. Jan to Jun 2025.</p>
+        <p>A 1.2 V to 2.4 V charge pump taken through the full-custom flow: schematic, layout, DRC/LVS, parasitic extraction and post-layout simulation. I led the schematic design and simulations, including the non-overlapping clock generator, level shifter, N-well max-voltage selector and comparator-based output control.</p>
+        <p class="tools">Cadence Virtuoso, Spectre, Quantus/Assura PEX, LTspice</p>
+        <a href="https://github.com/mosuleima/cmos-charge-pump-voltage-doubler">Design notes and results on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <a class="shot" href="https://github.com/mosuleima/analog-ic-design-labs"><img src="images/analog.jpg" alt="Gain and phase plot of the folded-cascode OTA"></a>
+      <div>
+        <h3>Analog IC design labs</h3>
+        <p class="meta">Analog Circuit Design course, grade 94. 2025 to 2026.</p>
+        <p>Seven analog blocks designed, simulated and laid out in Virtuoso: current mirrors, single- and multi-stage amplifiers, an OTA, a Miller-compensated amplifier, common-mode feedback and a bandgap reference. Sized with gm/ID, with matching, PEX and IR-drop checks in layout.</p>
+        <p class="tools">Cadence Virtuoso, ADE, Spectre</p>
+        <a href="https://github.com/mosuleima/analog-ic-design-labs">Method and results on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <a class="shot light" href="https://github.com/mosuleima/high-step-up-dcdc-converter"><img src="images/dcdc.jpg" alt="OrCAD schematic of the multi-stage boost converter"></a>
+      <div>
+        <h3>High step-up DC-DC converter, 5 V to 50 V</h3>
+        <p class="meta">Technion PEARL project with SolarEdge mentors. Jan to Jun 2024.</p>
+        <p>A multi-stage boost converter with GaN switches, a gate driver and RC snubbers, at 85% simulated efficiency. I did the CCM analysis and inductor sizing, built the LTspice models, and fixed overshoot, voltage spikes and output error in simulation. The project ended with the schematic, BOM and PCB footprints.</p>
+        <p class="tools">LTspice, OrCAD Capture, PSpice</p>
+        <a href="https://github.com/mosuleima/high-step-up-dcdc-converter">Design notes and files on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project text-only">
+      <div>
+        <h3>RTL formal verification</h3>
+        <p class="meta">Formal Verification of Hardware course, Technion. 2025 to 2026.</p>
+        <p>Wrote SVA assumptions, assertions and cover properties and ran Cadence JasperGold model checking on RTL designs. Found corner-case logic bugs and used counterexample traces to separate real design bugs from verification-setup issues.</p>
+        <p class="tools">SystemVerilog Assertions, Cadence JasperGold</p>
+      </div>
+    </article>
+
+    <article class="project text-only">
+      <div>
+        <h3>Hardware lab projects</h3>
+        <p class="meta">Technion EE Labs 1A, 1B, 2 and 3. 2022 to 2023.</p>
+        <p>Built analog and digital circuits on breadboards and measured them with oscilloscopes, signal generators, power supplies and multimeters. Compared measurements with hand calculations and simulation, and processed waveforms in Python and MATLAB. Lab 3 grade: 94.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="when">Nov 2025 to present</div>
+      <div>
+        <h3>Educational Content Developer and Technology Instructor</h3>
+        <p class="meta">Ytek Technologies, part-time</p>
+        <ul>
+          <li>Teach robotics and programming in Arabic (LEGO SPIKE Prime, micro:bit/MakeCode, Scratch) and write the syllabi and lesson materials used in several schools in northern Israel.</li>
+          <li>Bring new robotics kits such as VinciBot and Matatalab into the program: learn each kit hands-on, build the teaching material and train new instructors.</li>
+          <li>Lead school projects and work with principals and teachers to plan programs.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">2022 to 2025</div>
+      <div>
+        <h3>Private Tutor</h3>
+        <p class="meta">Limudnaim, part-time</p>
+        <ul>
+          <li>Tutored high-school and first/second-year university students in physics and math while studying full-time.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="when">2026</div>
+      <div>
+        <h3>B.Sc. in Electrical Engineering</h3>
+        <p class="meta">Technion, Israel Institute of Technology, Haifa</p>
+        <p>Tracks: VLSI and Chips, Energy and Power Systems, Machine Learning and Intelligent Systems.</p>
+        <p>Relevant courses: Analog Circuit Design (94), EE Lab 3 (94), Electronic Circuits (86), Intro to VLSI, Formal Verification of Hardware, Physical Electronics, Digital Systems and Computer Structure, Switched-Mode Power Converters, Intro to Robotics.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>EDA and simulation</dt><dd>Cadence Virtuoso (schematic, layout, DRC/LVS, PEX), Cadence JasperGold, LTspice, OrCAD Capture</dd>
+      <dt>HDL and verification</dt><dd>Verilog, SystemVerilog, SystemVerilog Assertions, formal verification</dd>
+      <dt>Programming and OS</dt><dd>Python, Tcl, Bash, MATLAB, C, Assembly, Linux (Ubuntu)</dd>
+      <dt>Lab</dt><dd>Oscilloscopes, signal generators, power supplies, multimeters</dd>
+      <dt>Languages</dt><dd>Arabic (native), Hebrew (high proficiency), English (high proficiency)</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>The fastest way to reach me is email: <a href="mailto:admohammadsul@gmail.com">admohammadsul@gmail.com</a>. Phone: <a href="tel:+972548179019">+972-54-817-9019</a>.</p>
+    <p><a href="https://www.linkedin.com/in/mohammad-suleiman-128014279/">LinkedIn</a> and <a href="https://github.com/mosuleima">GitHub</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
