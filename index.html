@@ -311,7 +311,7 @@ footer h2{margin-bottom:10px}
           <text class="sm" x="498" y="258" text-anchor="middle">φ1</text><text class="sm" x="498" y="308" text-anchor="middle">φ2</text>
           <text class="sm" x="970" y="58" text-anchor="end">Vout</text>
           <text class="vr" id="vOutTxt" x="996" y="140" text-anchor="end">0.00 V</text>
-          <g class="bk" data-k="cp" tabindex="0" role="button" aria-pressed="false" aria-label="Charge pump"><rect class="bx" x="290" y="30" width="220" height="120"/><text class="lb" x="400" y="80" text-anchor="middle">Charge pump</text><text class="sm" id="cpTop" x="400" y="118" text-anchor="middle">top plate 1.2 V</text></g>
+          <g class="bk" data-k="cp" tabindex="0" role="button" aria-pressed="false" aria-label="Charge pump"><rect class="bx" x="290" y="30" width="220" height="120"/><text class="lb" x="400" y="80" text-anchor="middle">Charge pump</text><text class="sm" id="cpTop" x="400" y="118" text-anchor="middle">charging to 1.2 V</text></g>
           <g class="bk" data-k="nw" tabindex="0" role="button" aria-pressed="false" aria-label="Floating N-well"><rect class="bx" x="590" y="30" width="220" height="120"/><text class="lb" x="700" y="98" text-anchor="middle">Floating N-well</text></g>
           <g class="bk" data-k="nocg" tabindex="0" role="button" aria-pressed="false" aria-label="Non-overlapping clock generator"><rect class="bx" x="110" y="230" width="300" height="120"/><text class="lb" x="260" y="282" text-anchor="middle">Non-overlapping</text><text class="lb" x="260" y="316" text-anchor="middle">clock generator</text></g>
           <g class="bk" data-k="ls" tabindex="0" role="button" aria-pressed="false" aria-label="Level shifter"><rect class="bx" x="590" y="230" width="220" height="120"/><text class="lb" x="700" y="298" text-anchor="middle">Level shifter</text></g>
@@ -663,7 +663,7 @@ const mask=document.getElementById('wvMask'),cur=document.getElementById('wvCur'
 const nets=id=>document.getElementById(id);
 const ALL=['nVin','nVin2','nClk','nP1cp','nP2cp','nP1ls','nP2ls','nLs1','nLs2','nCpnw','nOut'];
 const PH={
- p1:{on:['nVin','nVin2','nClk','nP1cp','nP1ls','nLs1'],tag:'φ1',col:'var(--poly)',top:'top plate charging to 1.2 V',txt:'The flying capacitor charges from Vin until it holds 1.2 V. The output capacitor alone feeds the load.'},
+ p1:{on:['nVin','nVin2','nClk','nP1cp','nP1ls','nLs1'],tag:'φ1',col:'var(--poly)',top:'charging to 1.2 V',txt:'The flying capacitor charges from Vin until it holds 1.2 V. The output capacitor alone feeds the load.'},
  d:{on:['nVin2','nClk'],tag:'dead',col:'var(--muted)',top:'all switches off',txt:'Dead time: every switch is off for a moment, so the pump capacitor can never short Vin to Vout.'},
  p2:{on:['nVin','nVin2','nClk','nP2cp','nP2ls','nLs2','nCpnw','nOut'],tag:'φ2',col:'var(--m2)',top:'top plate near 2.4 V',txt:'The capacitor’s bottom plate is tied to Vin, so its top plate rises to about twice Vin and pushes charge into the output.'}};
 const phaseOf=f=>f<P1[0]?'d':f<P1[1]?'p1':f<P2[0]?'d':f<P2[1]?'p2':'d';
