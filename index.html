@@ -142,6 +142,82 @@ input[type=range]{width:100%;height:44px;accent-color:var(--m2);background:trans
 footer{border-top:1.5px solid var(--ink);background:var(--soft)}
 footer h2{margin-bottom:10px}
 .mail{font:700 clamp(18px,2.6vw,28px)/1.2 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+/* charge pump, live block diagram */
+.live{margin-top:clamp(26px,4vw,48px);border:1.5px solid var(--ink)}
+.live-h{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--ink)}
+.live-h h3{font-size:19px}
+.live-h p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+.live-ctl{display:flex;gap:8px}
+.live-ctl button,.tabs button{font:600 15px var(--sans);min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.live-ctl button:hover,.tabs button:hover{background:var(--soft)}
+.live-b{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,8fr)}
+.live-b>div{padding:clamp(12px,2vw,22px)}
+.live-b>div+div{border-left:1px solid var(--ink)}
+.bd svg{width:100%;height:auto;display:block}
+.bd .lb{font:600 27px var(--sans);fill:var(--ink)}
+.bd .sm{font:500 20px var(--sans);fill:var(--muted)}
+.bd .vr{font:700 30px var(--mono);fill:var(--m1)}
+.bd .bx{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.bd .bk{cursor:pointer;outline:none}
+.bd .bk:hover .bx{fill:var(--soft)}
+.bd .bk.sel .bx{stroke:var(--m1);stroke-width:5}
+.bd .bk:focus-visible .bx{stroke:var(--poly);stroke-width:5}
+.bd .net{fill:none;stroke:var(--muted);stroke-width:3;opacity:.7}
+.bd .net.on{opacity:1;stroke:var(--m1);stroke-width:5.5;stroke-dasharray:12 9;animation:flow .45s linear infinite}
+.bd .net.p1.on{stroke:var(--poly)}.bd .net.p2.on{stroke:var(--m2)}
+.bd .net.dc{opacity:1;stroke:var(--m1);stroke-width:4;stroke-dasharray:none;animation:none}
+.bd .ah{fill:var(--ink)}
+@keyframes flow{to{stroke-dashoffset:-21}}
+.phase{display:flex;gap:12px;align-items:baseline;margin:14px 0 0;min-height:3.3em;font-size:16px}
+.phase b{flex:none;font:700 15px var(--mono);padding:3px 8px;border:1.5px solid currentColor}
+.wv svg{width:100%;height:auto;display:block}
+.wv text{font:500 15px var(--sans);fill:var(--muted)}
+.wv .rl{font:700 15px var(--mono);fill:var(--ink)}
+.bknote{border-top:1px solid var(--ink);padding:14px 16px;margin:0;max-width:none;font-size:16px;min-height:4.6em}
+.bknote b{font-family:var(--mono);font-size:15px}
+.figs2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);margin-top:clamp(18px,2.6vw,30px);align-items:start}
+.figs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(20px,3vw,36px);align-items:start}
+/* formal verification viewer */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tabs button[aria-pressed=true]{background:var(--poly);border-color:var(--poly);color:#fff}
+.sva{margin:0 0 12px;padding:10px 12px;background:var(--paper);border:1px solid var(--rule);font:500 13.5px/1.6 var(--mono);overflow-x:auto;white-space:pre}
+.sva .k{color:var(--m2)}.sva .o{color:var(--poly)}
+.fvw svg{width:100%;height:auto;display:block;background:var(--paper);border:1px solid var(--rule)}
+.fvw text{font:500 14px var(--sans);fill:var(--muted)}
+.fvw .rl{font:700 14px var(--mono);fill:var(--ink)}
+.fvw .sig{fill:none;stroke-width:2.6;stroke-linejoin:miter}
+.fvw .sig{stroke-dasharray:1;stroke-dashoffset:1;animation:plot .8s ease-out forwards}
+.fvnote{margin:12px 0 0;min-height:5em;font-size:16px}
+.illus{font-size:14px;color:var(--muted);margin:10px 0 0}
+/* labs table */
+.labs td:first-child{white-space:nowrap}
+/* experience timeline */
+.lede{color:var(--muted);margin:8px 0 0}
+.tl{list-style:none;margin:28px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:calc(9.5em + 30px);top:10px;bottom:20px;width:4px;background:var(--m1);opacity:.55}
+.tl>li{display:grid;grid-template-columns:9.5em 28px minmax(0,1fr);gap:0 18px;padding:0 0 30px;scroll-margin-top:80px}
+.tl .when{color:var(--muted);font-size:15px;text-align:right;padding-top:3px;font-variant-numeric:tabular-nums}
+.tl .node{position:relative;z-index:1;width:28px;height:28px;margin-top:1px;border:2px solid var(--c);background:var(--paper)}
+.tl .node::after{content:"";position:absolute;inset:3px;background:repeating-linear-gradient(45deg,var(--c) 0 1.5px,transparent 1.5px 5px)}
+.tl .work .node::after{background:var(--c);inset:5px}
+.tl h3{font-size:20px}
+.tl .org{color:var(--muted);margin:4px 0 8px;font-size:16px}
+.tl .org a{color:inherit;white-space:nowrap}
+.tl ul.pts{margin-bottom:0}
+/* coursework */
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5em,1fr));margin-top:22px;border-top:1.5px solid var(--ink);border-left:1.5px solid var(--ink)}
+.courses>div{border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);padding:12px 14px 14px}
+.courses h3{display:flex;gap:10px;align-items:center;font-size:16px;margin-bottom:8px}
+.degc{background:var(--soft)}.degc h3{font-size:18px;margin-bottom:8px}.degc p{font-size:15.5px;margin-bottom:10px}
+.courses ul{list-style:none;margin:0;padding:0}
+.courses li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:15.5px;border-top:1px dotted var(--rule)}
+.courses li:first-child{border-top:0}
+.courses li b{font:700 14px var(--mono);color:var(--poly);font-variant-numeric:tabular-nums}
+.deg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3.5vw,56px);align-items:start;margin-top:18px}
+@media(prefers-reduced-motion:reduce){.bd .net.on{animation:none}.fvw .sig{animation:none;stroke-dashoffset:0}}
+@media(max-width:900px){.live-b{grid-template-columns:minmax(0,1fr)}.live-b>div+div{border-left:0;border-top:1px solid var(--ink)}}
+@media(max-width:760px){.figs2,.figs3,.deg{grid-template-columns:minmax(0,1fr)}.tl::before{left:12px}.tl>li{grid-template-columns:28px minmax(0,1fr);gap:2px 16px}.tl .when{grid-column:2;text-align:left;padding:0}.tl .node{grid-row:1/span 2;grid-column:1}.tl .body{grid-column:2}}
+@media(max-width:600px){.bd{overflow-x:auto}.bd svg{min-width:620px}}
 @media(max-width:900px){.sheet{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "die" "b" "key";grid-template-rows:auto}.die{margin:16px 0}.tbB{border-top:1.5px solid var(--ink)!important}}
 @media(max-width:760px){.two,.two.flip,.cols,.figs{grid-template-columns:minmax(0,1fr)}.two.flip>.panel{order:2}.figs img[src*=hero]{max-width:300px}.trio{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){body{font-size:16px}.tb{grid-template-columns:minmax(0,1fr)}.tb .br{border-right:0}.bar{grid-template-columns:6.8em minmax(0,1fr) 3.8em;font-size:14px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px}.stack td::before{content:attr(data-l);color:var(--muted)}}
@@ -150,7 +226,7 @@ footer h2{margin-bottom:10px}
 <body>
 <nav class="nav" aria-label="Sections"><div class="wrap">
 <b>M. Suleiman</b>
-<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Courses</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
 </div></nav>
 
 <header class="band"><div class="wrap sheet">
@@ -207,9 +283,55 @@ footer h2{margin-bottom:10px}
       <p class="muted" style="font-size:14px;margin-top:8px">Transistor-level runs used a 48 Ω load instead of 10 Ω, so their current is lower.</p>
     </div>
   </div>
+  <div class="live" id="cpLive">
+    <div class="live-h">
+      <div><h3>The doubler, one clock cycle at a time</h3><p>Redrawn from the project's block diagram. Select a block to see what it does.</p></div>
+      <div class="live-ctl"><button type="button" id="cpPlay">Pause</button><button type="button" id="cpStep">Next phase</button></div>
+    </div>
+    <div class="live-b">
+      <div class="bd">
+        <svg id="bdSvg" viewBox="0 0 1000 440" role="group" aria-label="Block diagram of the charge-pump voltage doubler">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="ah" d="M0 0L10 5L0 10z"/></marker></defs>
+          <path class="net" id="nGnd" d="M30 410H970M260 350V410M700 350V410"/>
+          <path class="net" id="nVin" d="M30 90H286" marker-end="url(#ah)"/>
+          <path class="net" id="nVin2" d="M190 90V226" marker-end="url(#ah)"/>
+          <path class="net" id="nClk" d="M30 290H106" marker-end="url(#ah)"/>
+          <path class="net p1" id="nP1cp" d="M330 230V154" marker-end="url(#ah)"/>
+          <path class="net p2" id="nP2cp" d="M390 230V154" marker-end="url(#ah)"/>
+          <path class="net p1" id="nP1ls" d="M410 268H586" marker-end="url(#ah)"/>
+          <path class="net p2" id="nP2ls" d="M410 318H586" marker-end="url(#ah)"/>
+          <path class="net p1" id="nLs1" d="M660 230V154" marker-end="url(#ah)"/>
+          <path class="net p2" id="nLs2" d="M740 230V154" marker-end="url(#ah)"/>
+          <path class="net" id="nCpnw" d="M510 90H586" marker-end="url(#ah)"/>
+          <path class="net" id="nOut" d="M810 90H970"/>
+          <path class="net dc" id="nFb" d="M850 90V290H814" marker-end="url(#ah)"/>
+          <g style="fill:var(--ink)"><circle cx="30" cy="90" r="7"/><circle cx="970" cy="90" r="7"/><circle cx="30" cy="410" r="7"/><circle cx="970" cy="410" r="7"/><circle cx="190" cy="90" r="5"/><circle cx="850" cy="90" r="5"/></g>
+          <text class="sm" x="40" y="74">Vin 1.2 V</text><text class="sm" x="34" y="276">Clk</text><text class="sm" x="40" y="398">GND</text>
+          <text class="sm" x="322" y="200" text-anchor="end">φ1</text><text class="sm" x="400" y="200">φ2</text>
+          <text class="sm" x="498" y="258" text-anchor="middle">φ1</text><text class="sm" x="498" y="308" text-anchor="middle">φ2</text>
+          <text class="sm" x="970" y="58" text-anchor="end">Vout</text>
+          <text class="vr" id="vOutTxt" x="996" y="140" text-anchor="end">0.00 V</text>
+          <g class="bk" data-k="cp" tabindex="0" role="button" aria-pressed="false" aria-label="Charge pump"><rect class="bx" x="290" y="30" width="220" height="120"/><text class="lb" x="400" y="80" text-anchor="middle">Charge pump</text><text class="sm" id="cpTop" x="400" y="118" text-anchor="middle">top plate 1.2 V</text></g>
+          <g class="bk" data-k="nw" tabindex="0" role="button" aria-pressed="false" aria-label="Floating N-well"><rect class="bx" x="590" y="30" width="220" height="120"/><text class="lb" x="700" y="98" text-anchor="middle">Floating N-well</text></g>
+          <g class="bk" data-k="nocg" tabindex="0" role="button" aria-pressed="false" aria-label="Non-overlapping clock generator"><rect class="bx" x="110" y="230" width="300" height="120"/><text class="lb" x="260" y="282" text-anchor="middle">Non-overlapping</text><text class="lb" x="260" y="316" text-anchor="middle">clock generator</text></g>
+          <g class="bk" data-k="ls" tabindex="0" role="button" aria-pressed="false" aria-label="Level shifter"><rect class="bx" x="590" y="230" width="220" height="120"/><text class="lb" x="700" y="298" text-anchor="middle">Level shifter</text></g>
+        </svg>
+        <p class="phase" id="cpPhase"><b>φ1</b><span></span></p>
+      </div>
+      <div class="wv">
+        <svg id="wvSvg" viewBox="0 0 640 330" role="img" aria-label="Timing diagram: the clock, two non-overlapping phases with dead time between them, and the output voltage stepping up each cycle"></svg>
+        <p class="muted" style="font-size:14px;margin:10px 0 0">Start-up sped up to seven cycles. In simulation the output needs about 150 µs to settle, as the plot below shows.</p>
+      </div>
+    </div>
+    <p class="bknote" id="bkNote" aria-live="polite">Select a block in the diagram to see what it does.</p>
+  </div>
   <div class="figs">
-    <figure><img class="shot" src="images/charge-pump.jpg" width="900" height="532" alt="Full layout of the charge-pump voltage doubler with a clean LVS result"><figcaption>Full layout with the final LVS run: schematic and layout match.</figcaption></figure>
-    <figure><img class="shot" src="images/hero-layout.jpg" width="461" height="587" alt="Full-custom layout of the level shifter in Cadence Virtuoso"><figcaption>Level shifter layout.</figcaption></figure>
+    <figure><img class="shot" src="images/charge-pump.jpg" width="900" height="532" alt="Full layout of the charge-pump voltage doubler with a clean LVS result" loading="lazy"><figcaption>Full layout with the final LVS run: schematic and layout match.</figcaption></figure>
+    <figure><img class="shot" src="images/hero-layout.jpg" width="461" height="587" alt="Full-custom layout of the level shifter in Cadence Virtuoso" loading="lazy"><figcaption>Level shifter layout.</figcaption></figure>
+  </div>
+  <div class="figs2">
+    <figure><img class="shot" src="images/cp-schematic.jpg" width="1200" height="672" alt="Transistor-level schematic of the full doubler in Cadence Virtuoso" loading="lazy"><figcaption>Full transistor-level schematic: clock generator, level shifters, pump switches and the output stage.</figcaption></figure>
+    <figure><img class="shot" src="images/cp-vout.jpg" width="1200" height="555" alt="Transient simulation: the output climbs in steps from 0 V and settles near 2 V after about 150 microseconds, above the 1.2 V input" loading="lazy"><figcaption>Start-up transient: the output climbs one step per cycle and settles near 2 V, well above the 1.2 V input.</figcaption></figure>
   </div>
 </div></section>
 
@@ -231,6 +353,11 @@ footer h2{margin-bottom:10px}
       <ul class="tools"><li>Cadence Virtuoso</li><li>ADE</li><li>Spectre</li><li>PEX</li></ul>
       <p style="margin-top:14px"><a href="https://github.com/mosuleima/analog-ic-design-labs">Method and results on GitHub</a></p>
     </div>
+  </div>
+  <div class="figs3">
+    <figure><img class="shot" src="images/gmid.jpg" width="1200" height="484" alt="PMOS characterization curves: drain current per width against gm over ID for six channel lengths" loading="lazy"><figcaption>PMOS characterization: I<sub>D</sub>/W against gm/I<sub>D</sub> for channel lengths from 200 nm to 1 µm. Every device was sized from curves like these.</figcaption></figure>
+    <figure><img class="shot" src="images/ota5t.jpg" width="1200" height="709" alt="Schematic of the five-transistor OTA with a PMOS mirror load and NMOS tail source" loading="lazy"><figcaption>Five-transistor OTA: NMOS input pair, PMOS mirror load, NMOS tail source.</figcaption></figure>
+    <figure><img class="shot" src="images/mirror-array.jpg" width="1200" height="512" alt="Schematic of a current-mirror array with five outputs" loading="lazy"><figcaption>Current-mirror array with output ratios of 1, 2, 4, 20 and 100.</figcaption></figure>
   </div>
 </div></section>
 
@@ -265,37 +392,110 @@ footer h2{margin-bottom:10px}
       <tr><td data-l="Problem">Switching loss</td><td data-l="Seen">Silicon MOSFET too slow and lossy</td><td data-l="Fix">GaN switches with a gate driver</td></tr>
     </tbody></table></div>
   </div>
+  <div class="figs3">
+    <figure><img class="shot" src="images/boost-before.jpg" width="900" height="873" alt="LTspice output voltage before the fix: overshoot to about 67 volts, settling near 56 volts" loading="lazy"><figcaption>Before: the output overshot to about 67 V and settled near 56 V instead of 50 V.</figcaption></figure>
+    <figure><img class="shot" src="images/boost-after.jpg" width="900" height="892" alt="LTspice output voltage after the fix: settles at about 50 volts with little overshoot" loading="lazy"><figcaption>After retuning: the output settles at about 50 V with almost no overshoot.</figcaption></figure>
+    <figure><img class="shot" src="images/boost-ccm.jpg" width="900" height="880" alt="Inductor current waveform staying between about 1.4 and 1.9 amps" loading="lazy"><figcaption>Inductor current stays between about 1.4 A and 1.9 A and never reaches zero, so the converter runs in CCM.</figcaption></figure>
+  </div>
 </div></section>
 
-<section class="band proj" id="fv"><div class="wrap cols">
-  <div>
-    <div class="ph"><span class="sw" style="--c:var(--poly)"></span><div><h2>RTL formal verification</h2><p class="meta">Formal Verification of Hardware course, Technion, 2025 to 2026. Course work, so the code is not public.</p></div></div>
-    <p>Wrote SystemVerilog Assertions for RTL designs and ran Cadence JasperGold model checking.</p>
-    <div class="trio"><div><b>Assumptions</b>constrain the inputs to legal behaviour</div><div><b>Assertions</b>check the behaviour the spec asks for</div><div><b>Cover properties</b>prove key scenarios can happen at all</div></div>
-    <p>Found corner-case logic bugs, and used counterexample traces to tell a real design bug from a mistake in my own setup before reporting it.</p>
-    <ul class="tools"><li>SystemVerilog Assertions</li><li>Cadence JasperGold</li></ul>
+<section class="band proj" id="fv"><div class="wrap">
+  <div class="ph"><span class="sw" style="--c:var(--poly)"></span><div><h2>RTL formal verification</h2><p class="meta">Formal Verification of Hardware course, Technion, October 2025 to January 2026. Course work, so the code is not public.</p></div></div>
+  <div class="two">
+    <div>
+      <p>Wrote SystemVerilog Assertions for RTL designs and proved them with Cadence JasperGold. Model checking explores every legal input sequence, so a property either holds for all of them or the tool returns the exact trace that breaks it.</p>
+      <div class="trio"><div><b>Assumptions</b>constrain the inputs to legal behaviour</div><div><b>Assertions</b>check the behaviour the spec asks for</div><div><b>Cover properties</b>prove key scenarios can happen at all</div></div>
+      <ul class="pts">
+        <li>Found corner-case logic bugs in the designs.</li>
+        <li>Read every counterexample trace before reporting it, to tell a real design bug from a missing or wrong assumption in my own setup.</li>
+        <li>Used cover properties so that a passing assertion could not be passing vacuously.</li>
+      </ul>
+      <ul class="tools"><li>SystemVerilog Assertions</li><li>Cadence JasperGold</li><li>SystemVerilog</li></ul>
+    </div>
+    <div class="panel fvw">
+      <h3>Reading a trace</h3>
+      <p class="muted" style="font-size:15px">Three outcomes I learned to tell apart. Pick one.</p>
+      <div class="tabs" id="fvTabs" role="group" aria-label="Trace type">
+        <button type="button" data-m="bug">Design bug</button><button type="button" data-m="setup">Setup mistake</button><button type="button" data-m="cover">Cover hit</button>
+      </div>
+      <pre class="sva" id="fvCode"></pre>
+      <svg id="fvSvg" viewBox="0 0 650 262" role="img" aria-labelledby="fvNote"></svg>
+      <p class="fvnote" id="fvNote" aria-live="polite"></p>
+      <p class="illus">Illustration: a generic request and acknowledge handshake, not the course RTL.</p>
+    </div>
   </div>
-  <div id="lab">
-    <div class="ph"><span class="sw" style="--c:var(--nw)"></span><div><h2>Hardware lab projects</h2><p class="meta">Technion EE Labs 1A, 1B, 2 and 3, 2022 to 2023. Lab 3 grade 94.</p></div></div>
-    <p>Built analog and digital circuits on breadboards: RC and resonant networks, switching circuits and digital interfaces.</p>
-    <p>Measured them with oscilloscopes, signal generators, power supplies and multimeters, compared every measurement with hand calculation and simulation, and explained each mismatch. Processed the waveforms in Python and MATLAB.</p>
-    <ul class="tools"><li>Oscilloscope</li><li>Signal generator</li><li>Python</li><li>MATLAB</li></ul>
+</div></section>
+
+<section class="band proj" id="lab"><div class="wrap">
+  <div class="ph"><span class="sw" style="--c:var(--nw)"></span><div><h2>Hardware lab projects</h2><p class="meta">Technion EE Labs 1A, 1B, 2 and 3, 2022 to 2023.</p></div></div>
+  <div class="two">
+    <div>
+      <p>Built analog and digital circuits on breadboards: RC and resonant networks, switching circuits and digital interfaces.</p>
+      <p>Measured them with oscilloscopes, signal generators, power supplies and multimeters, compared every measurement with hand calculation and simulation, and explained each mismatch. Processed the waveforms in Python and MATLAB.</p>
+      <ul class="tools"><li>Oscilloscope</li><li>Signal generator</li><li>Python</li><li>MATLAB</li></ul>
+    </div>
+    <div class="panel"><table class="labs"><thead><tr><th>Lab course</th><th class="n">Grade</th></tr></thead><tbody>
+      <tr><td>EE Lab 1A</td><td class="n">85</td></tr>
+      <tr><td>EE Lab 1B</td><td class="n">88</td></tr>
+      <tr><td>EE Lab 2</td><td class="n">87</td></tr>
+      <tr><td>EE Lab 3</td><td class="n">94</td></tr>
+    </tbody></table></div>
   </div>
 </div></section>
 </main>
 
-<section class="band proj" id="experience"><div class="wrap cols">
-  <div id="ytek">
-    <h2 style="margin-bottom:8px">Experience</h2>
-    <div class="job"><span class="when">Nov 2025 to now</span><div><h3>Educational content developer and technology instructor</h3><p class="muted" style="margin:2px 0 8px">Ytek Technologies, part-time</p>
-      <ul class="pts"><li>Teach robotics and programming in Arabic with LEGO SPIKE Prime, micro:bit and Scratch, and write the syllabi used in several schools in northern Israel.</li><li>Bring new kits such as VinciBot and Matatalab into the program: learn each one hands-on, build the material and train new instructors.</li><li>Lead school projects with principals and teachers.</li></ul></div></div>
-    <div class="job"><span class="when">2022 to 2025</span><div><h3>Private tutor</h3><p class="muted" style="margin:2px 0 8px">Limudnaim, part-time</p><p>Tutored high-school and first and second-year university students in physics and math while studying full-time.</p></div></div>
-  </div>
-  <div>
-    <h2 style="margin-bottom:8px">Education</h2>
-    <div class="job"><span class="when">2019 to 2026</span><div><h3>B.Sc. in Electrical Engineering</h3><p class="muted" style="margin:2px 0 8px">Technion, Israel Institute of Technology, Haifa</p>
-      <p>Tracks: VLSI and Chips, Energy and Power Systems, Machine Learning and Intelligent Systems.</p>
-      <p>Relevant courses: Analog Circuit Design (94), EE Lab 3 (94), Electronic Circuits (86), Intro to VLSI, Formal Verification of Hardware, Physical Electronics, Digital Systems and Computer Structure, Switched-Mode Power Converters, Intro to Robotics.</p></div></div>
+<section class="band proj" id="experience"><div class="wrap">
+  <h2>Experience and projects</h2>
+  <p class="lede">Paid work and the engineering projects behind it, newest first. The square markers use the same colours as the blocks on the die above.</p>
+  <ol class="tl">
+    <li class="work" id="ytek" style="--c:var(--ink)"><span class="when">Nov 2025 to now</span><span class="node"></span><div class="body">
+      <h3>Educational content developer and technology instructor</h3><p class="org">Ytek Technologies, part-time job</p>
+      <ul class="pts">
+        <li>Teach robotics and programming in Arabic with LEGO SPIKE Prime, micro:bit and Scratch to school groups in Arraba, Yafa an-Naseriyye and Mashhad.</li>
+        <li>Write the syllabi these schools use, and bring new kits such as VinciBot and Matatalab into the program: learn each one hands-on, then build its lessons.</li>
+        <li>Train newly hired instructors.</li>
+        <li>Act as the link between schools and the company: work with principals and teachers, present the company's programs and lead school projects.</li>
+      </ul></div></li>
+    <li style="--c:var(--poly)"><span class="when">Oct 2025 to Jan 2026</span><span class="node"></span><div class="body">
+      <h3>RTL formal verification</h3><p class="org">Technion, Formal Verification of Hardware. <a href="#fv">Project details</a></p>
+      <ul class="pts"><li>Wrote SVA assumptions, assertions and cover properties for RTL designs and ran them in Cadence JasperGold.</li><li>Debugged counterexample traces to separate real design bugs from setup mistakes.</li></ul></div></li>
+    <li style="--c:var(--diff)"><span class="when">2025 to 2026</span><span class="node"></span><div class="body">
+      <h3>Analog IC design labs</h3><p class="org">Technion, Analog Circuit Design, grade 94. <a href="#ota">Project details</a></p>
+      <ul class="pts"><li>Designed, simulated and laid out seven blocks on 180nm at 1.8 V, from current mirrors to a folded-cascode OTA with common-mode feedback and a bandgap reference.</li><li>Sized every device with gm/I<sub>D</sub> across process corners.</li></ul></div></li>
+    <li style="--c:var(--m1)"><span class="when">Jan to Jun 2025</span><span class="node"></span><div class="body">
+      <h3>180nm CMOS charge-pump voltage doubler</h3><p class="org">Technion VLSI Lab, Project B, grade 94. <a href="#cp">Project details</a></p>
+      <ul class="pts"><li>Led the schematic design and simulations in a two-person team, through layout, DRC, LVS and post-layout simulation in Cadence Virtuoso.</li><li>LVS clean with zero DRC violations; 2.07 V from 1.2 V after extraction.</li></ul></div></li>
+    <li style="--c:var(--m2)"><span class="when">Jan to Jun 2024</span><span class="node"></span><div class="body">
+      <h3>High step-up DC-DC converter, 5 V to 50 V</h3><p class="org">Technion PEARL, Project A, with SolarEdge engineers as mentors, grade 93. <a href="#boost">Project details</a></p>
+      <ul class="pts"><li>CCM analysis, inductor sizing and LTspice models; fixed overshoot, switching spikes and a missed output level in simulation.</li><li>Delivered the OrCAD schematic, BOM and PCB footprints with my teammate; 85% simulated efficiency.</li></ul></div></li>
+    <li class="work" style="--c:var(--ink)"><span class="when">2022 to 2025</span><span class="node"></span><div class="body">
+      <h3>Private tutor</h3><p class="org">Limudnaim, part-time job</p>
+      <ul class="pts"><li>Tutored physics and math for high-school students and first and second-year university students, alongside a full-time degree.</li></ul></div></li>
+    <li style="--c:var(--nw)"><span class="when">2022 to 2023</span><span class="node"></span><div class="body">
+      <h3>Hardware lab projects</h3><p class="org">Technion EE Labs 1A to 3. <a href="#lab">Project details</a></p>
+      <ul class="pts"><li>Built and measured analog and digital circuits on the bench, and checked each result against hand calculation and simulation.</li></ul></div></li>
+  </ol>
+</div></section>
+
+<section class="band proj" id="education"><div class="wrap">
+  <h2>Education and coursework</h2>
+  <div class="courses">
+    <div class="degc"><h3>B.Sc. in Electrical Engineering</h3><p>Technion, Israel Institute of Technology, Haifa, 2019 to 2026.</p><p>Tracks: VLSI and Chips, Energy and Power Systems, Machine Learning and Intelligent Systems.</p><p class="muted" style="font-size:14px;margin:0">Courses grouped by area from my transcript. Grades shown where 85 or higher; full transcript on request.</p></div>
+    <div><h3><span class="sw" style="--c:var(--diff)"></span>Analog and devices</h3><ul>
+      <li><span>Analog Circuit Design</span><b>94</b></li><li><span>Electronic Circuits</span><b>86</b></li><li><span>Physical Electronics</span></li><li><span>Semiconductor Devices</span></li><li><span>Circuit Theory</span></li></ul></div>
+    <div><h3><span class="sw" style="--c:var(--m1)"></span>VLSI and digital</h3><ul>
+      <li><span>Introduction to VLSI</span></li><li><span>Formal Verification of Hardware</span></li><li><span>Digital Systems and Computer Structure</span></li></ul></div>
+    <div><h3><span class="sw" style="--c:var(--poly)"></span>Projects and labs</h3><ul>
+      <li><span>Project B: charge-pump doubler</span><b>94</b></li><li><span>Project A: boost converter</span><b>93</b></li><li><span>EE Lab 3</span><b>94</b></li><li><span>EE Lab 1B</span><b>88</b></li><li><span>EE Lab 2</span><b>87</b></li><li><span>EE Lab 1A</span><b>85</b></li></ul></div>
+    <div><h3><span class="sw" style="--c:var(--m2)"></span>Power and energy</h3><ul>
+      <li><span>Switched-Mode Power Converters</span></li><li><span>Power Systems and Smart Grid</span></li></ul></div>
+    <div><h3><span class="sw" style="--c:var(--nw)"></span>Signals, control and fields</h3><ul>
+      <li><span>Signals and Systems</span></li><li><span>Random Signals</span></li><li><span>Control Systems 1</span></li><li><span>Waves and Distributed Systems</span></li><li><span>Electromagnetic Fields</span></li></ul></div>
+    <div><h3><span class="sw" style="--c:var(--ink)"></span>Computing and machine learning</h3><ul>
+      <li><span>Introduction to Computer Science</span><b>85</b></li><li><span>Learning Systems</span></li><li><span>Image Processing</span></li><li><span>Data Analysis and Processing</span></li><li><span>Computer Networks 1 and 2</span></li><li><span>Data Structures and Algorithms</span></li><li><span>Introduction to Robotics</span></li></ul></div>
+    <div><h3><span class="sw" style="--c:var(--muted)"></span>Math and physics</h3><ul>
+      <li><span>Calculus 1M</span><b>99</b></li><li><span>Physics 1M</span><b>91</b></li><li><span>Complex Functions</span><b>88</b></li><li><span>Differential Equations</span><b>87</b></li><li><span>Calculus 2, PDE and Fourier</span></li><li><span>Statistical Inference</span></li><li><span>Physics 2 and 3</span></li></ul></div>
+    <!-- ONLINE COURSES: add a block here, same markup -->
   </div>
 </div></section>
 
@@ -305,7 +505,9 @@ footer h2{margin-bottom:10px}
     <div><h3>EDA and simulation</h3><p>Cadence Virtuoso (schematic, layout, DRC/LVS, PEX), Cadence JasperGold, Spectre, LTspice, OrCAD Capture</p></div>
     <div><h3>HDL and verification</h3><p>Verilog, SystemVerilog, SystemVerilog Assertions, formal verification</p></div>
     <div><h3>Programming</h3><p>Python, Tcl, Bash, MATLAB, C, Assembly, Linux (Ubuntu), AI coding tools such as Claude Code</p></div>
-    <div><h3>Lab and languages</h3><p>Oscilloscopes, signal generators, power supplies, multimeters. Arabic (native), Hebrew and English (high proficiency).</p></div>
+    <div><h3>Lab bench</h3><p>Oscilloscopes, signal generators, power supplies, multimeters, breadboard prototyping</p></div>
+    <div><h3>Teaching and leading</h3><p>Train new instructors and write syllabi at Ytek, work directly with school principals, and three years of one-on-one tutoring in physics and math.</p></div>
+    <div><h3>Languages</h3><p>Arabic (native), Hebrew and English (high proficiency), basic Spanish</p></div>
   </div>
 </div></section>
 
@@ -422,6 +624,112 @@ duty.addEventListener('input',upd);
 document.getElementById('dset').addEventListener('click',()=>{duty.value=D0;upd()});
 const ro=new ResizeObserver(draw);ro.observe(svg);
 upd();
+}
+
+/* charge pump: live block diagram and timing */
+{
+const NS='http://www.w3.org/2000/svg',RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wv=document.getElementById('wvSvg'),bd=document.getElementById('bdSvg');
+const N=7,X0=70,X1=630,CW=(X1-X0)/N,VT=2.07,VMAX=2.4,K=.33;
+const vy=v=>305-v/VMAX*95;
+const P1=[.06,.44],P2=[.56,.94];
+/* output voltage model: rises only during phase 2, slight droop otherwise */
+const steps=[0];for(let n=0;n<N;n++)steps.push(steps[n]+(VT-steps[n])*K);
+function vAt(t){const n=Math.min(Math.floor(t),N-1),f=t-n,a=steps[n],b=steps[n+1];
+ if(f<P2[0])return a-.012*f;if(f<P2[1]){const u=(f-P2[0])/(P2[1]-P2[0]);return a-.012*P2[0]+(b-a+.012*P2[0])*(1-Math.exp(-4*u))/(1-Math.exp(-4))}return b-.012*(f-P2[1])}
+const x=t=>X0+t*CW;
+let h='<defs><pattern id="dtH" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" style="stroke:var(--poly);stroke-width:2;opacity:.45"/></pattern></defs>';
+const dt=[[0,P1[0]]];for(let n=0;n<N;n++){dt.push([n+P1[1],n+P2[0]]);dt.push([n+P2[1],Math.min(N,n+1+P1[0])])}
+dt.forEach(([a,b])=>{h+='<rect x="'+x(a)+'" y="80" width="'+(x(b)-x(a))+'" height="115" fill="url(#dtH)"/>'});
+let clk='',p1='',p2='';
+for(let n=0;n<N;n++){const a=x(n),m=x(n+.5),b=x(n+1);clk+='M'+a+' 66V36H'+m+'V66H'+b;
+ p1+='M'+a+' 126H'+x(n+P1[0])+'V96H'+x(n+P1[1])+'V126H'+b;
+ p2+='M'+a+' 186H'+x(n+P2[0])+'V156H'+x(n+P2[1])+'V186H'+b}
+h+='<path d="'+clk+'" style="fill:none;stroke:var(--ink);stroke-width:2.5"/>';
+h+='<path d="'+p1+'" style="fill:none;stroke:var(--poly);stroke-width:3"/>';
+h+='<path d="'+p2+'" style="fill:none;stroke:var(--m2);stroke-width:3"/>';
+h+='<line x1="'+X0+'" x2="'+X1+'" y1="'+vy(1.2)+'" y2="'+vy(1.2)+'" style="stroke:var(--muted);stroke-dasharray:4 5"/>';
+h+='<line x1="'+X0+'" x2="'+X1+'" y1="'+vy(VT)+'" y2="'+vy(VT)+'" style="stroke:var(--m1);stroke-dasharray:4 5;opacity:.7"/>';
+h+='<line x1="'+X0+'" x2="'+X1+'" y1="305" y2="305" style="stroke:var(--rule)"/>';
+let vp='';for(let t=0;t<=N;t+=.01)vp+=(vp?'L':'M')+x(t).toFixed(1)+' '+vy(vAt(Math.min(t,N-1e-6))).toFixed(1);
+h+='<path d="'+vp+'" style="fill:none;stroke:var(--m1);stroke-width:3"/>';
+h+='<text class="rl" x="8" y="56">Clk</text><text class="rl" x="8" y="116">φ1</text><text class="rl" x="8" y="176">φ2</text><text class="rl" x="8" y="262">Vout</text>';
+h+='<text x="'+(X1-4)+'" y="'+(vy(1.2)-6)+'" text-anchor="end">Vin 1.2 V</text><text x="'+(X1-4)+'" y="'+(vy(VT)-6)+'" text-anchor="end">2.07 V after layout</text>';
+h+='<text x="'+x(1.5)+'" y="18" text-anchor="middle" style="fill:var(--poly)">hatched: dead time, no switch on</text>';
+h+='<rect id="wvMask" x="'+X0+'" y="22" width="0" height="290" style="fill:var(--paper);opacity:.6"/>';
+h+='<line id="wvCur" x1="'+X0+'" x2="'+X0+'" y1="24" y2="310" style="stroke:var(--ink);stroke-width:2"/>';
+wv.innerHTML=h;
+const mask=document.getElementById('wvMask'),cur=document.getElementById('wvCur'),vTxt=document.getElementById('vOutTxt'),cpTop=document.getElementById('cpTop'),ph=document.getElementById('cpPhase');
+const nets=id=>document.getElementById(id);
+const ALL=['nVin','nVin2','nClk','nP1cp','nP2cp','nP1ls','nP2ls','nLs1','nLs2','nCpnw','nOut'];
+const PH={
+ p1:{on:['nVin','nVin2','nClk','nP1cp','nP1ls','nLs1'],tag:'φ1',col:'var(--poly)',top:'top plate charging to 1.2 V',txt:'The flying capacitor charges from Vin until it holds 1.2 V. The output capacitor alone feeds the load.'},
+ d:{on:['nVin2','nClk'],tag:'dead',col:'var(--muted)',top:'all switches off',txt:'Dead time: every switch is off for a moment, so the pump capacitor can never short Vin to Vout.'},
+ p2:{on:['nVin','nVin2','nClk','nP2cp','nP2ls','nLs2','nCpnw','nOut'],tag:'φ2',col:'var(--m2)',top:'top plate near 2.4 V',txt:'The capacitor’s bottom plate is tied to Vin, so its top plate rises to about twice Vin and pushes charge into the output.'}};
+const phaseOf=f=>f<P1[0]?'d':f<P1[1]?'p1':f<P2[0]?'d':f<P2[1]?'p2':'d';
+let t=0,last=null,playing=!RM,visible=true,shown='';
+function render(){
+ const k=phaseOf(t-Math.floor(t)),p=PH[k],cx=x(t);
+ cur.setAttribute('x1',cx);cur.setAttribute('x2',cx);mask.setAttribute('x',cx);mask.setAttribute('width',Math.max(0,X1-cx));
+ vTxt.textContent=Math.max(0,vAt(Math.min(t,N-1e-6))).toFixed(2)+' V';
+ if(k!==shown){shown=k;ALL.forEach(id=>nets(id).classList.toggle('on',p.on.includes(id)));cpTop.textContent=p.top;
+  ph.querySelector('b').textContent=p.tag;ph.querySelector('b').style.color=p.col;ph.querySelector('span').textContent=p.txt}}
+function frame(ts){
+ if(playing&&visible){if(last!==null){t+=(ts-last)/1000*.55;if(t>=N+.35)t=0}last=ts;render()}else last=null;
+ requestAnimationFrame(frame)}
+const play=document.getElementById('cpPlay');
+function setPlay(v){playing=v;play.textContent=v?'Pause':'Play'}
+play.addEventListener('click',()=>setPlay(!playing));
+document.getElementById('cpStep').addEventListener('click',()=>{setPlay(false);
+ const b=[P1[0],P1[1],P2[0],P2[1],1+P1[0]],n=Math.floor(t),f=t-n;let nx=b.find(v=>v>f+1e-6);t=n+nx+.02;if(t>=N)t=P1[0]+.02;render()});
+if('IntersectionObserver' in window)new IntersectionObserver(e=>{visible=e[0].isIntersecting}).observe(document.getElementById('cpLive'));
+if(RM){t=3.7;setPlay(false)}
+render();requestAnimationFrame(frame);
+/* block notes */
+const NOTE={
+ nocg:'<b>Non-overlapping clock generator.</b> Turns the input clock into φ1 and φ2, two phases that are never high together. The dead time between them keeps both switch sets from conducting at once, which would dump the pump capacitor back into the supply.',
+ ls:'<b>Level shifter.</b> Switches on the output side sit near 2.4 V, and a 1.2 V gate signal cannot turn their PMOS devices fully off. The level shifter lifts φ1 and φ2 into the Vout domain, which is why Vout feeds back into it.',
+ cp:'<b>Charge pump.</b> In φ1 the flying capacitor charges to Vin. In φ2 its bottom plate is tied to Vin, so the top plate rises to about twice Vin and passes charge to the output.',
+ nw:'<b>Floating N-well.</b> The PMOS bodies have to sit at the highest voltage in the circuit, and that moves between Vin and Vout as the output ramps up. A max-voltage selector ties the well to whichever is higher, to keep the body diodes off and avoid latch-up.'};
+const note=document.getElementById('bkNote'),bks=[...bd.querySelectorAll('.bk')];
+function pick(g){bks.forEach(b=>{const s=b===g;b.classList.toggle('sel',s);b.setAttribute('aria-pressed',s)});note.innerHTML=NOTE[g.dataset.k]}
+bks.forEach(g=>{g.addEventListener('click',()=>pick(g));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(g)}})});
+}
+
+/* formal verification trace viewer */
+{
+const svg=document.getElementById('fvSvg'),code=document.getElementById('fvCode'),note=document.getElementById('fvNote'),tabs=document.getElementById('fvTabs');
+const X0=90,CW=54,C=10;
+const A='<span class="k">assert property</span> (@(posedge clk) req <span class="o">|-></span> ##[1:3] ack);';
+const M={
+ bug:{req:[0,0,1,1,1,1,1,1,1,1],ack:[0,0,0,0,0,0,0,0,0,0],code:A,mark:5,ok:false,
+  txt:'Counterexample at cycle 5. The request was raised at cycle 2 and held, exactly as the protocol allows, and no acknowledge came within three cycles. The inputs are legal, so this is a real design bug, and the trace shows where to look.'},
+ setup:{req:[0,0,1,0,0,0,0,0,0,0],ack:[0,0,0,0,0,0,0,0,0,0],drop:3,code:'<span class="k">assume property</span> (@(posedge clk) req &amp;&amp; !ack <span class="o">|=></span> req);\n'+A,mark:5,ok:false,
+  txt:'Same failure, different cause. Here req dropped after one cycle, which the protocol forbids, so the tool was exploring an input that can never happen. That is a gap in my setup, not the RTL. The assumption on the first line rules it out, and the failure goes away.'},
+ cover:{req:[0,0,1,1,1,0,0,0,0,0],ack:[0,0,0,0,1,0,0,0,0,0],code:'<span class="k">cover property</span> (@(posedge clk) req ##[1:3] ack);',mark:4,ok:true,
+  txt:'Cover hit at cycle 4: the tool found a legal trace where a request gets its acknowledge. Without a hit like this, a passing assertion could just mean the scenario never happens.'}};
+const x=c=>X0+c*CW;
+function wave(v,yh,yl){let d='M'+X0+' '+(v[0]?yh:yl);for(let c=0;c<C;c++){const y=v[c]?yh:yl;if(c&&v[c]!==v[c-1])d+='V'+y;d+='H'+x(c+1)}return d}
+function show(m){
+ const s=M[m];tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+ code.innerHTML=s.code;note.textContent=s.txt;
+ let h='';for(let c=0;c<=C;c++)h+='<line x1="'+x(c)+'" x2="'+x(c)+'" y1="16" y2="228" style="stroke:var(--rule);stroke-width:1"/>';
+ h+='<rect x="'+x(3)+'" y="70" width="'+3*CW+'" height="92" style="fill:var(--m1);opacity:.1"/>';
+ h+='<path d="M'+x(3)+' 188v8H'+x(6)+'v-8" style="fill:none;stroke:var(--m1);stroke-width:2"/><text x="'+x(4.5)+'" y="214" text-anchor="middle" style="fill:var(--m1)">ack expected in cycles 3 to 5</text>';
+ let ck='';for(let c=0;c<C;c++)ck+='M'+x(c)+' 52V28H'+x(c+.5)+'V52H'+x(c+1);
+ h+='<path class="sig" pathLength="1" d="'+ck+'" style="stroke:var(--muted)"/>';
+ h+='<path class="sig" pathLength="1" d="'+wave(s.req,80,106)+'" style="stroke:var(--ink)"/>';
+ h+='<path class="sig" pathLength="1" d="'+wave(s.ack,128,154)+'" style="stroke:var(--ink);animation-delay:.15s"/>';
+ h+='<text class="rl" x="10" y="46">clk</text><text class="rl" x="10" y="98">req</text><text class="rl" x="10" y="146">ack</text>';
+ for(let c=0;c<C;c++)h+='<text x="'+x(c+.5)+'" y="252" text-anchor="middle">'+c+'</text>';
+ if(s.drop)h+='<circle cx="'+x(s.drop)+'" cy="93" r="15" style="fill:none;stroke:var(--poly);stroke-width:2.5"/><text x="'+(x(s.drop)+20)+'" y="74" style="fill:var(--poly)">req drops: illegal input</text>';
+ const mx=x(s.mark+.5),col=s.ok?'var(--diff)':'var(--poly)';
+ h+='<circle cx="'+mx+'" cy="141" r="16" style="fill:var(--paper);stroke:'+col+';stroke-width:3"/>';
+ h+=s.ok?'<path d="M'+(mx-8)+' 141l6 6l11-12" style="fill:none;stroke:'+col+';stroke-width:3.5;stroke-linecap:round"/>':'<path d="M'+(mx-6)+' 135l12 12m0-12l-12 12" style="stroke:'+col+';stroke-width:3.5;stroke-linecap:round"/>';
+ h+='<text x="'+(mx+22)+'" y="174" style="fill:'+col+'">'+(s.ok?'covered':'fails')+' at cycle '+s.mark+'</text>';
+ svg.innerHTML=h}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.m)});
+show('bug');
 }
 </script>
 </body>
