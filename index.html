@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammad Suleiman | Electrical Engineer</title>
-<meta name="description" content="Mohammad Suleiman, Electrical Engineer (B.Sc., Technion 2026). Analog and mixed-signal IC design, layout and verification.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://mosuleima.github.io/">
 <meta property="og:type" content="website">
@@ -15,249 +14,415 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+
+<meta name="description" content="Mohammad Suleiman, electrical engineer (B.Sc. Technion 2026). Analog and mixed-signal IC design, layout, formal verification and power electronics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@87.5,500;87.5,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --paper: #ffffff;
-    --ink: #1a1d24;
-    --muted: #59606e;
-    --rule: #e2e5eb;
-    --metal: #1f4fd6;
-    --metal-soft: #eef2fd;
-    --well: #16181d;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-  }
-  a { color: var(--metal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  a:hover { text-decoration-thickness: 2px; }
-  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--metal); outline-offset: 3px; }
-  img { max-width: 100%; display: block; }
-
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
-
-  /* Hero */
-  .hero { padding: 64px 0 56px; border-bottom: 1px solid var(--rule); }
-  .hero-grid { display: grid; grid-template-columns: 1fr 300px; gap: 56px; align-items: center; }
-  .hero h1 { font-size: 52px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 14px; }
-  .hero .role { font-size: 21px; color: var(--ink); margin: 0 0 18px; max-width: 34em; }
-  .hero .seeking { color: var(--muted); margin: 0 0 28px; max-width: 38em; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-  .btn {
-    display: inline-block; padding: 11px 20px; border-radius: 6px; font-weight: 500;
-    text-decoration: none; border: 1px solid var(--metal);
-  }
-  .btn.primary { background: var(--metal); color: #fff; }
-  .btn.primary:hover { background: #1940b0; }
-  .btn.ghost { color: var(--metal); background: transparent; }
-  .btn.ghost:hover { background: var(--metal-soft); }
-  .contact-line { margin-top: 20px; color: var(--muted); font-size: 15px; }
-  .contact-line a { color: var(--muted); }
-
-  .silicon { margin: 0; }
-  .silicon img { border-radius: 4px; background: var(--well); width: 100%; height: auto; }
-  .silicon figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
-
-  /* Sections */
-  section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
-  h2 { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 28px; }
-  h3 { font-size: 20px; font-weight: 600; margin: 0 0 4px; line-height: 1.3; }
-  .meta { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
-  p { margin: 0 0 12px; max-width: 40em; }
-
-  /* Projects */
-  .project { display: grid; grid-template-columns: 380px 1fr; gap: 32px; padding: 28px 0; border-top: 1px solid var(--rule); }
-  .project:first-of-type { border-top: 0; padding-top: 0; }
-  .project .shot { background: var(--well); border-radius: 4px; overflow: hidden; align-self: start; }
-  .project .shot img { width: 100%; height: 230px; object-fit: cover; }
-  .project .shot.light { background: #fff; border: 1px solid var(--rule); }
-  .project .shot.light img { object-fit: contain; }
-  .project ul { margin: 0 0 12px; padding-left: 20px; max-width: 40em; }
-  .project li { margin-bottom: 4px; }
-  .tools { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
-  .project.text-only { grid-template-columns: 1fr; }
-
-  /* Experience & education */
-  .entry { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 18px 0; border-top: 1px solid var(--rule); }
-  .entry:first-of-type { border-top: 0; padding-top: 0; }
-  .entry .when { color: var(--muted); font-size: 15px; padding-top: 3px; }
-  .entry ul { margin: 6px 0 0; padding-left: 20px; max-width: 40em; }
-
-  /* Skills */
-  .skills { display: grid; grid-template-columns: 200px 1fr; gap: 10px 24px; margin: 0; }
-  .skills dt { font-weight: 500; }
-  .skills dd { margin: 0; color: var(--ink); }
-
-  footer { padding: 48px 0 64px; }
-  footer p { max-width: none; }
-
-  @media (max-width: 820px) {
-    .hero { padding: 40px 0 40px; }
-    .hero-grid { grid-template-columns: 1fr; gap: 32px; }
-    .hero h1 { font-size: 38px; }
-    .hero .role { font-size: 19px; }
-    .silicon { max-width: 220px; }
-    .project { grid-template-columns: 1fr; gap: 16px; }
-    .project .shot img { height: 200px; }
-    .entry, .skills { grid-template-columns: 1fr; gap: 4px; }
-    .skills dd { margin-bottom: 12px; }
-    section { padding: 40px 0; }
-  }
+/* VOICE  a portfolio that reads like engineering paperwork: exact, calm, proud of real numbers
+   IDEA   a layout check plot: the whole career drawn as one die floorplan on a plotter sheet, with a drafting title block
+   PICTURE the die, every project a cell hatched in its own layer colour, pad ring around it, drawn in by the plotter on load
+   COLOUR plotter paper white, black ink, metal-1 blue leads, poly red marks what matters, green, magenta and ochre only as layers; night = layout canvas
+   TYPE   Martian Mono (cell-name lettering) for name and headings + Instrument Sans for reading
+   LAYOUT laptop: die left, title block and floorplan key right; phone: title block, die, key. Projects below in bands, each with its own working figure */
+:root{color-scheme:light dark;
+--paper:light-dark(#ffffff,#0f1116);--ink:light-dark(#15171c,#eceef3);--muted:light-dark(#585e69,#a6acb8);--rule:light-dark(#d6dae1,#2b303b);--soft:light-dark(#f3f5f8,#171a22);
+--m1:light-dark(#1d4ed8,#79a2ff);--poly:light-dark(#cf1f3a,#ff6f82);--diff:light-dark(#0a8259,#43d6a0);--m2:light-dark(#9c1d8a,#e374d3);--nw:light-dark(#a87b00,#e6bf55);
+--mono:"Martian Mono",ui-monospace,monospace;--sans:"Instrument Sans","Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+a{color:var(--m1);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--poly);outline-offset:3px}
+img{max-width:100%;display:block;height:auto}
+h1,h2,h3{font-family:var(--mono);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px)}
+h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0 0 14px;max-width:66ch}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.muted{color:var(--muted)}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);padding:10px max(5vw,16px)}
+.nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
+.nav b{font-family:var(--mono);font-size:15px;margin-right:auto}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 0}
+.nav a:hover{color:var(--m1)}
+.sheet{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"die a" "die b" "key key";grid-template-rows:auto 1fr auto;column-gap:clamp(20px,3vw,44px);row-gap:0}
+.die{grid-area:die;border:1.5px solid var(--ink);padding:clamp(8px,1.4vw,18px)}
+.die svg{width:100%;height:auto;display:block;aspect-ratio:1}
+.tbA{grid-area:a}.tbB{grid-area:b;border-top:0!important;grid-template-rows:auto auto 1fr}
+.tb{border:1.5px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tb>div{border-top:1px solid var(--ink);padding:10px 14px}
+.tb .br{border-right:1px solid var(--ink)}
+.tb>div:first-child{border-top:0}
+.tbB>div{border-top:1px solid var(--ink)}.tbB>div:first-child{border-top:0}
+.tb .full{grid-column:1/-1}
+.tb small{display:block;font-size:13px;color:var(--muted);line-height:1.3;margin-bottom:2px}
+.tb h1{font-size:clamp(34px,4.3vw,54px);margin:4px 0 6px}
+.tb .role{font-size:19px;margin:0}
+.pads{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.pad{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:var(--paper)}
+.pad::before{content:"";width:12px;height:12px;background:repeating-linear-gradient(45deg,var(--poly) 0 2px,transparent 2px 4px);border:1.5px solid var(--poly)}
+.pad:hover{background:var(--soft)}
+.pad.main{background:var(--ink);color:var(--paper)}
+.pad.main:hover{background:var(--m1);border-color:var(--m1)}
+.key{grid-area:key;border:1.5px solid var(--ink);padding:12px 14px;margin-top:20px}
+.key h2{font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:6px}
+.key ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(19em,1fr));gap:2px 16px}
+.key a{display:flex;gap:10px;align-items:center;color:var(--ink);text-decoration:none;min-height:36px;font-size:15px}
+.key a:hover{color:var(--m1)}
+.sw{flex:none;width:18px;height:18px;border:1.5px solid var(--c);background:repeating-linear-gradient(45deg,var(--c) 0 1.5px,transparent 1.5px 5px)}
+/* die drawing */
+.ol{fill:none;stroke-width:2.2}
+.blk{cursor:pointer;outline:none}
+.blk .hat{opacity:.32;transition:opacity .2s}
+.blk:hover .hat,.blk:focus-visible .hat{opacity:.6}
+.blk:hover .ol,.blk:focus-visible .ol{stroke-width:4}
+.lbl{font:600 34px var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:10px;stroke-linejoin:round}
+.wire{fill:none;stroke:var(--m1);stroke-width:5;opacity:.75}
+.draw .ol,.draw .wire{stroke-dasharray:1;stroke-dashoffset:1;animation:plot 1.1s ease-out forwards;animation-delay:var(--d,0s)}
+.draw .fade{opacity:0;animation:show .5s ease-out forwards;animation-delay:calc(var(--d,0s) + .7s)}
+@keyframes plot{to{stroke-dashoffset:0}}
+@keyframes show{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.draw .ol,.draw .wire{animation:none;stroke-dashoffset:0}.draw .fade{animation:none;opacity:1}html{scroll-behavior:auto}}
+/* projects */
+.proj{border-top:1.5px solid var(--ink)}
+.ph{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.ph .sw{width:28px;height:28px;margin-top:4px}
+.meta{color:var(--muted);font-size:15px;margin:6px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3.5vw,56px);align-items:start}
+.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.panel{border:1px solid var(--rule);background:var(--soft);padding:clamp(14px,2vw,22px)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.tools li{font-size:14px;border:1px solid var(--rule);padding:3px 10px;background:var(--paper)}
+ul.pts{margin:0 0 14px;padding-left:20px}
+ul.pts li{margin-bottom:6px;max-width:64ch}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.shot{border:1px solid var(--rule);background:#fff;padding:8px;width:100%}
+.figs{display:grid;grid-template-columns:minmax(0,1.69fr) minmax(0,.785fr);gap:clamp(14px,2vw,28px);margin-top:clamp(20px,3vw,36px);align-items:end}
+/* efficiency stepper */
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.steps button{font:600 15px var(--sans);min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.steps button[aria-pressed=true]{background:var(--m1);border-color:var(--m1);color:#fff}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:15px}
+.bar .t{height:22px;background:var(--paper);border:1px solid var(--rule)}
+.bar .f{height:100%;background:repeating-linear-gradient(45deg,var(--m1) 0 2px,color-mix(in srgb,var(--m1) 35%,transparent) 2px 6px);transition:filter .2s}
+.bar.on .f{background:var(--m1)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar.on{font-weight:600}
+.note{margin:14px 0 0;min-height:3.2em;font-size:16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sel td{background:color-mix(in srgb,var(--m1) 12%,transparent)}
+/* boost explorer */
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:14px var(--sans);fill:var(--muted);paint-order:stroke;stroke:var(--soft);stroke-width:4px}
+.read{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline;margin-bottom:6px}
+.read .big{font:700 clamp(30px,4vw,44px)/1 var(--mono);color:var(--m2)}
+.read span{font-size:15px;color:var(--muted)}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:12px;font-size:15px}
+input[type=range]{width:100%;height:44px;accent-color:var(--m2);background:transparent}
+.ctl button{font:600 14px var(--sans);min-height:44px;padding:0 12px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:6px 0 16px}
+.trio div{border-top:4px solid var(--poly);padding-top:8px;font-size:15px}
+.trio b{display:block;font-size:16px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.job{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 18px;padding:14px 0;border-top:1px solid var(--rule)}
+.job .when{color:var(--muted);font-size:15px;white-space:nowrap}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:22px 32px}
+.skills p{font-size:16px}
+footer{border-top:1.5px solid var(--ink);background:var(--soft)}
+footer h2{margin-bottom:10px}
+.mail{font:700 clamp(18px,2.6vw,28px)/1.2 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:900px){.sheet{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "die" "b" "key";grid-template-rows:auto}.die{margin:16px 0}.tbB{border-top:1.5px solid var(--ink)!important}}
+@media(max-width:760px){.two,.two.flip,.cols,.figs{grid-template-columns:minmax(0,1fr)}.two.flip>.panel{order:2}.figs img[src*=hero]{max-width:300px}.trio{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:16px}.tb{grid-template-columns:minmax(0,1fr)}.tb .br{border-right:0}.bar{grid-template-columns:6.8em minmax(0,1fr) 3.8em;font-size:14px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px}.stack td::before{content:attr(data-l);color:var(--muted)}}
 </style>
 </head>
 <body>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+<b>M. Suleiman</b>
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></nav>
 
-<header class="hero">
-  <div class="wrap hero-grid">
+<header class="band"><div class="wrap sheet">
+  <div class="die" id="die" aria-label="Floorplan drawing of a chip whose blocks are Mohammad's projects. Select a block to read about it.">
+    <svg viewBox="0 0 1000 1000" id="dieSvg" class="draw" role="img" aria-labelledby="dieT">
+      <title id="dieT">A chip floorplan: charge pump, analog OTAs, boost converter, formal verification, lab bench and Ytek robotics blocks inside a pad ring</title>
+      <defs id="defs"></defs>
+      <g id="ring"></g><g id="wires"></g><g id="blocks"></g>
+    </svg>
+  </div>
+    <div class="tb tbA"><div class="full"><small>Engineer</small><h1>Mohammad Suleiman</h1><p class="role">Electrical engineer, B.Sc. Technion 2026. I design analog and mixed-signal circuits from schematic to post-layout simulation, and verify RTL with SVA and JasperGold.</p></div></div>
+    <div class="tb tbB">
+      <div class="full" style="border-top:0"><small>Looking for</small>A junior role in Israel in physical design, design verification, DFT, analog/mixed-signal IC design, or hardware validation and test.</div>
+      <div class="br"><small>Based in</small>Mashhad, Israel</div>
+      <div><small>Now</small>Technology instructor at Ytek Technologies</div>
+      <div class="full"><small>Contact pads</small>
+        <div class="pads">
+          <a class="pad main" href="Mohammad_Suleiman_CV.pdf">Download CV</a>
+          <a class="pad" href="mailto:admohammadsul@gmail.com">Email</a>
+          <a class="pad" href="https://www.linkedin.com/in/mohammad-suleiman-128014279/">LinkedIn</a>
+          <a class="pad" href="https://github.com/mosuleima">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <nav class="key" aria-label="Floorplan key"><h2>Floorplan key: each block is a project</h2><ul id="keyList"></ul></nav>
+</div></header>
+
+<main id="projects">
+<section class="band proj" id="cp"><div class="wrap">
+  <div class="ph"><span class="sw" style="--c:var(--m1)"></span><div><h2>180nm CMOS charge-pump voltage doubler</h2><p class="meta">Technion VLSI Lab, two-person team, January to June 2025. Ended at post-layout simulation; not fabricated.</p></div></div>
+  <div class="two">
     <div>
-      <h1>Mohammad Suleiman</h1>
-      <p class="role">Electrical engineer, B.Sc. Technion 2026. I design analog and mixed-signal circuits from schematic to layout and post-layout simulation, and verify RTL with SVA and JasperGold.</p>
-      <p class="seeking">Looking for a junior role in Israel in physical design, design verification, DFT, analog/mixed-signal IC design, or hardware validation and test.</p>
-      <div class="actions">
-        <a class="btn primary" href="Mohammad_Suleiman_CV.pdf" download>Download CV</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/mohammad-suleiman-128014279/">LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/mosuleima">GitHub</a>
-        <a class="btn ghost" href="mailto:admohammadsul@gmail.com">Email</a>
-      </div>
-      <p class="contact-line">Mashhad, Israel. <a href="mailto:admohammadsul@gmail.com">admohammadsul@gmail.com</a>, <a href="tel:+972548179019">+972-54-817-9019</a></p>
+      <p>A doubler that takes 1.2 V to a 2.4 V target in a 180nm CMOS process, taken through the full-custom flow in Cadence Virtuoso: schematic, layout, DRC and LVS, parasitic extraction and post-layout simulation.</p>
+      <ul class="pts">
+        <li>I led the schematic design and the simulations, and shared the layout and DRC fixes with my teammate.</li>
+        <li>Designed the non-overlapping clock generator, the level shifter, the N-well max-voltage selector and the comparator-based output control.</li>
+        <li>Final layout: LVS clean with zero mismatches and zero DRC violations.</li>
+      </ul>
+      <h3 style="margin:22px 0 8px">What I took from it</h3>
+      <ul class="pts">
+        <li>A doubler that works with ideal switches still needs level shifting, clean non-overlapping phases and correct body biasing before it works with real transistors.</li>
+        <li>Parasitics belong in the sizing from the start. Capacitor and routing resistance cost the last 8 points of efficiency.</li>
+      </ul>
+      <ul class="tools"><li>Cadence Virtuoso</li><li>Spectre</li><li>DRC/LVS</li><li>Quantus/Assura PEX</li><li>LTspice</li></ul>
+      <p style="margin-top:14px"><a href="https://github.com/mosuleima/cmos-charge-pump-voltage-doubler">Design notes and results on GitHub</a></p>
     </div>
-    <figure class="silicon">
-      <img src="images/hero-layout.jpg" width="461" height="587" alt="Full-custom layout of the level shifter from my 180nm charge-pump design in Cadence Virtuoso">
-      <figcaption>Level shifter layout from my 180nm charge-pump design.</figcaption>
-    </figure>
-  </div>
-</header>
-
-<main>
-<section id="projects">
-  <div class="wrap">
-    <h2>Projects</h2>
-
-    <article class="project">
-      <a class="shot" href="https://github.com/mosuleima/cmos-charge-pump-voltage-doubler"><img src="images/charge-pump.jpg" alt="Full layout of the charge-pump voltage doubler with a clean LVS result"></a>
-      <div>
-        <h3>180nm CMOS charge-pump voltage doubler</h3>
-        <p class="meta">Technion VLSI Lab, two-person team. Jan to Jun 2025.</p>
-        <p>A 1.2 V to 2.4 V charge pump taken through the full-custom flow: schematic, layout, DRC/LVS, parasitic extraction and post-layout simulation. I led the schematic design and simulations, including the non-overlapping clock generator, level shifter, N-well max-voltage selector and comparator-based output control.</p>
-        <p class="tools">Cadence Virtuoso, Spectre, Quantus/Assura PEX, LTspice</p>
-        <a href="https://github.com/mosuleima/cmos-charge-pump-voltage-doubler">Design notes and results on GitHub</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <a class="shot" href="https://github.com/mosuleima/analog-ic-design-labs"><img src="images/analog.jpg" alt="Gain and phase plot of the folded-cascode OTA"></a>
-      <div>
-        <h3>Analog IC design labs</h3>
-        <p class="meta">Analog Circuit Design course, grade 94. 2025 to 2026.</p>
-        <p>Seven analog blocks designed, simulated and laid out in Virtuoso: current mirrors, single- and multi-stage amplifiers, an OTA, a Miller-compensated amplifier, common-mode feedback and a bandgap reference. Sized with gm/ID, with matching, PEX and IR-drop checks in layout.</p>
-        <p class="tools">Cadence Virtuoso, ADE, Spectre</p>
-        <a href="https://github.com/mosuleima/analog-ic-design-labs">Method and results on GitHub</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <a class="shot light" href="https://github.com/mosuleima/high-step-up-dcdc-converter"><img src="images/dcdc.jpg" alt="OrCAD schematic of the multi-stage boost converter"></a>
-      <div>
-        <h3>High step-up DC-DC converter, 5 V to 50 V</h3>
-        <p class="meta">Technion PEARL project with SolarEdge mentors. Jan to Jun 2024.</p>
-        <p>A multi-stage boost converter with GaN switches, a gate driver and RC snubbers, at 85% simulated efficiency. I did the CCM analysis and inductor sizing, built the LTspice models, and fixed overshoot, voltage spikes and output error in simulation. The project ended with the schematic, BOM and PCB footprints.</p>
-        <p class="tools">LTspice, OrCAD Capture, PSpice</p>
-        <a href="https://github.com/mosuleima/high-step-up-dcdc-converter">Design notes and files on GitHub</a>
-      </div>
-    </article>
-
-    <article class="project text-only">
-      <div>
-        <h3>RTL formal verification</h3>
-        <p class="meta">Formal Verification of Hardware course, Technion. 2025 to 2026.</p>
-        <p>Wrote SVA assumptions, assertions and cover properties and ran Cadence JasperGold model checking on RTL designs. Found corner-case logic bugs and used counterexample traces to separate real design bugs from verification-setup issues.</p>
-        <p class="tools">SystemVerilog Assertions, Cadence JasperGold</p>
-      </div>
-    </article>
-
-    <article class="project text-only">
-      <div>
-        <h3>Hardware lab projects</h3>
-        <p class="meta">Technion EE Labs 1A, 1B, 2 and 3. 2022 to 2023.</p>
-        <p>Built analog and digital circuits on breadboards and measured them with oscilloscopes, signal generators, power supplies and multimeters. Compared measurements with hand calculations and simulation, and processed waveforms in Python and MATLAB. Lab 3 grade: 94.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="wrap">
-    <h2>Experience</h2>
-    <div class="entry">
-      <div class="when">Nov 2025 to present</div>
-      <div>
-        <h3>Educational Content Developer and Technology Instructor</h3>
-        <p class="meta">Ytek Technologies, part-time</p>
-        <ul>
-          <li>Teach robotics and programming in Arabic (LEGO SPIKE Prime, micro:bit/MakeCode, Scratch) and write the syllabi and lesson materials used in several schools in northern Israel.</li>
-          <li>Bring new robotics kits such as VinciBot and Matatalab into the program: learn each kit hands-on, build the teaching material and train new instructors.</li>
-          <li>Lead school projects and work with principals and teachers to plan programs.</li>
-        </ul>
-      </div>
-    </div>
-    <div class="entry">
-      <div class="when">2022 to 2025</div>
-      <div>
-        <h3>Private Tutor</h3>
-        <p class="meta">Limudnaim, part-time</p>
-        <ul>
-          <li>Tutored high-school and first/second-year university students in physics and math while studying full-time.</li>
-        </ul>
-      </div>
+    <div class="panel">
+      <h3>Where the efficiency went</h3>
+      <p class="muted" style="font-size:15px">Each step adds something real. Pick a step to see what it cost.</p>
+      <div class="steps" id="steps" role="group" aria-label="Design step"></div>
+      <div class="bars" id="bars"></div>
+      <p class="note" id="note" aria-live="polite"></p>
+      <div class="scroll"><table id="cpTable"><thead><tr><th></th><th class="n">Theory</th><th class="n">Ideal switches</th><th class="n">Transistors</th><th class="n">Post-layout</th></tr></thead><tbody></tbody></table></div>
+      <p class="muted" style="font-size:14px;margin-top:8px">Transistor-level runs used a 48 Ω load instead of 10 Ω, so their current is lower.</p>
     </div>
   </div>
-</section>
+  <div class="figs">
+    <figure><img class="shot" src="images/charge-pump.jpg" width="900" height="532" alt="Full layout of the charge-pump voltage doubler with a clean LVS result"><figcaption>Full layout with the final LVS run: schematic and layout match.</figcaption></figure>
+    <figure><img class="shot" src="images/hero-layout.jpg" width="461" height="587" alt="Full-custom layout of the level shifter in Cadence Virtuoso"><figcaption>Level shifter layout.</figcaption></figure>
+  </div>
+</div></section>
 
-<section id="education">
-  <div class="wrap">
-    <h2>Education</h2>
-    <div class="entry">
-      <div class="when">2026</div>
-      <div>
-        <h3>B.Sc. in Electrical Engineering</h3>
-        <p class="meta">Technion, Israel Institute of Technology, Haifa</p>
-        <p>Tracks: VLSI and Chips, Energy and Power Systems, Machine Learning and Intelligent Systems.</p>
-        <p>Relevant courses: Analog Circuit Design (94), EE Lab 3 (94), Electronic Circuits (86), Intro to VLSI, Formal Verification of Hardware, Physical Electronics, Digital Systems and Computer Structure, Switched-Mode Power Converters, Intro to Robotics.</p>
-      </div>
+<section class="band proj" id="ota"><div class="wrap">
+  <div class="ph"><span class="sw" style="--c:var(--diff)"></span><div><h2>Analog IC design labs</h2><p class="meta">Analog Circuit Design course, grade 94, 2025 to 2026. Labs done in pairs.</p></div></div>
+  <div class="two flip">
+    <div class="panel">
+      <figure><img class="shot" src="images/analog.jpg" width="900" height="345" alt="Gain and phase plot of the folded-cascode OTA"><figcaption>Folded-cascode OTA, gain and phase.</figcaption></figure>
+      <div class="scroll" style="margin-top:14px"><table><thead><tr><th>Folded-cascode OTA</th><th class="n">Spec</th><th class="n">Simulated</th></tr></thead>
+      <tbody><tr><td>DC open-loop gain</td><td class="n">≥ 55 dB</td><td class="n">≈ 70 dB</td></tr><tr><td>CMRR</td><td class="n">none set</td><td class="n">≈ 80 dB</td></tr></tbody></table></div>
+    </div>
+    <div>
+      <p>Seven blocks designed, simulated and laid out in Virtuoso on a 180nm process at 1.8 V: current mirrors, single- and multi-stage amplifiers, a five-transistor OTA, a folded-cascode OTA with common-mode feedback, a Miller-compensated amplifier and a bandgap reference.</p>
+      <ul class="pts">
+        <li>Sized every device with gm/ID, from NMOS and PMOS curves characterized across tt, ss and ff corners.</li>
+        <li>Five-transistor OTA targets: at least 30 dB gain and 60 dB CMRR within 0.5 mW, driving 0.5 pF.</li>
+        <li>Stability and noise: phase margin and pole-zero analysis. In layout: matching, parasitic extraction and IR-drop checks.</li>
+      </ul>
+      <ul class="tools"><li>Cadence Virtuoso</li><li>ADE</li><li>Spectre</li><li>PEX</li></ul>
+      <p style="margin-top:14px"><a href="https://github.com/mosuleima/analog-ic-design-labs">Method and results on GitHub</a></p>
     </div>
   </div>
-</section>
+</div></section>
 
-<section id="skills">
-  <div class="wrap">
-    <h2>Skills</h2>
-    <dl class="skills">
-      <dt>EDA and simulation</dt><dd>Cadence Virtuoso (schematic, layout, DRC/LVS, PEX), Cadence JasperGold, LTspice, OrCAD Capture</dd>
-      <dt>HDL and verification</dt><dd>Verilog, SystemVerilog, SystemVerilog Assertions, formal verification</dd>
-      <dt>Programming and OS</dt><dd>Python, Tcl, Bash, MATLAB, C, Assembly, Linux (Ubuntu)</dd>
-      <dt>Lab</dt><dd>Oscilloscopes, signal generators, power supplies, multimeters</dd>
-      <dt>Languages</dt><dd>Arabic (native), Hebrew (high proficiency), English (high proficiency)</dd>
-    </dl>
+<section class="band proj" id="boost"><div class="wrap">
+  <div class="ph"><span class="sw" style="--c:var(--m2)"></span><div><h2>High step-up DC-DC converter, 5 V to 50 V</h2><p class="meta">Technion PEARL project with SolarEdge engineers as mentors, two-person team, January to June 2024. Ended with the OrCAD schematic, BOM and PCB footprints; no board was built.</p></div></div>
+  <div class="two">
+    <div>
+      <p>A boost converter with three extra stages, each adding an inductor, a diode and two capacitors, to reach a gain of 10. GaN switches with a gate driver and RC snubbers; 85% simulated efficiency.</p>
+      <ul class="pts">
+        <li>Did the CCM analysis and sized the inductors: 150 µH for the first stage, 50 µH for the others.</li>
+        <li>Built the LTspice models and fixed overshoot, switching spikes and a missed output level in simulation.</li>
+        <li>Shared component selection, the schematic, the BOM and the footprints with my teammate.</li>
+      </ul>
+      <ul class="tools"><li>LTspice</li><li>OrCAD Capture</li><li>PSpice</li></ul>
+      <p style="margin-top:14px"><a href="https://github.com/mosuleima/high-step-up-dcdc-converter">Design notes and files on GitHub</a></p>
+    </div>
+    <div class="panel">
+      <h3>Try the gain equation</h3>
+      <p class="muted" style="font-size:15px">In CCM, V<sub>out</sub> / V<sub>in</sub> = (1 + n·D) / (1 − D), with n = 3 extra stages. Ideal switches, no losses.</p>
+      <div class="read"><b class="big" id="vout">50.0 V</b><span id="gainTxt">gain 10.0 at D = 0.692</span></div>
+      <div class="fig" id="gfig"><svg id="gsvg" aria-label="Ideal gain against duty cycle"></svg></div>
+      <div class="ctl"><label for="duty">Duty cycle D</label><input id="duty" type="range" min="0.30" max="0.92" step="any" value="0.6923077"><button id="dset" type="button">Reset to 10×</button></div>
+      <p class="note" style="font-size:15px">The ideal design point is D = 9/13 ≈ 0.69. In simulation the output missed 50 V there; after rechecking the calculation and the L and C values, the working point moved to D = 0.9.</p>
+    </div>
   </div>
-</section>
+  <div class="two flip" style="margin-top:28px">
+    <figure class="panel"><img class="shot" src="images/dcdc.jpg" width="900" height="544" alt="OrCAD schematic of the multi-stage boost converter"><figcaption>OrCAD schematic of the final circuit.</figcaption></figure>
+    <div class="scroll"><table class="stack"><thead><tr><th>Problem</th><th>Seen in simulation</th><th>Fix</th></tr></thead><tbody>
+      <tr><td data-l="Problem">Overshoot</td><td data-l="Seen">About 10 V on the output at start-up</td><td data-l="Fix">Retuned the converter parameters</td></tr>
+      <tr><td data-l="Problem">Spikes</td><td data-l="Seen">Fast voltage and current spikes on the diodes and switch</td><td data-l="Fix">RC snubber across each diode and the switch</td></tr>
+      <tr><td data-l="Problem">Output level</td><td data-l="Seen">Output did not settle at 50 V</td><td data-l="Fix">Rechecked D and the L/C values, moved D to 0.9</td></tr>
+      <tr><td data-l="Problem">Switching loss</td><td data-l="Seen">Silicon MOSFET too slow and lossy</td><td data-l="Fix">GaN switches with a gate driver</td></tr>
+    </tbody></table></div>
+  </div>
+</div></section>
+
+<section class="band proj" id="fv"><div class="wrap cols">
+  <div>
+    <div class="ph"><span class="sw" style="--c:var(--poly)"></span><div><h2>RTL formal verification</h2><p class="meta">Formal Verification of Hardware course, Technion, 2025 to 2026. Course work, so the code is not public.</p></div></div>
+    <p>Wrote SystemVerilog Assertions for RTL designs and ran Cadence JasperGold model checking.</p>
+    <div class="trio"><div><b>Assumptions</b>constrain the inputs to legal behaviour</div><div><b>Assertions</b>check the behaviour the spec asks for</div><div><b>Cover properties</b>prove key scenarios can happen at all</div></div>
+    <p>Found corner-case logic bugs, and used counterexample traces to tell a real design bug from a mistake in my own setup before reporting it.</p>
+    <ul class="tools"><li>SystemVerilog Assertions</li><li>Cadence JasperGold</li></ul>
+  </div>
+  <div id="lab">
+    <div class="ph"><span class="sw" style="--c:var(--nw)"></span><div><h2>Hardware lab projects</h2><p class="meta">Technion EE Labs 1A, 1B, 2 and 3, 2022 to 2023. Lab 3 grade 94.</p></div></div>
+    <p>Built analog and digital circuits on breadboards: RC and resonant networks, switching circuits and digital interfaces.</p>
+    <p>Measured them with oscilloscopes, signal generators, power supplies and multimeters, compared every measurement with hand calculation and simulation, and explained each mismatch. Processed the waveforms in Python and MATLAB.</p>
+    <ul class="tools"><li>Oscilloscope</li><li>Signal generator</li><li>Python</li><li>MATLAB</li></ul>
+  </div>
+</div></section>
 </main>
 
-<footer id="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p>The fastest way to reach me is email: <a href="mailto:admohammadsul@gmail.com">admohammadsul@gmail.com</a>. Phone: <a href="tel:+972548179019">+972-54-817-9019</a>.</p>
-    <p><a href="https://www.linkedin.com/in/mohammad-suleiman-128014279/">LinkedIn</a> and <a href="https://github.com/mosuleima">GitHub</a>.</p>
+<section class="band proj" id="experience"><div class="wrap cols">
+  <div id="ytek">
+    <h2 style="margin-bottom:8px">Experience</h2>
+    <div class="job"><span class="when">Nov 2025 to now</span><div><h3>Educational content developer and technology instructor</h3><p class="muted" style="margin:2px 0 8px">Ytek Technologies, part-time</p>
+      <ul class="pts"><li>Teach robotics and programming in Arabic with LEGO SPIKE Prime, micro:bit and Scratch, and write the syllabi used in several schools in northern Israel.</li><li>Bring new kits such as VinciBot and Matatalab into the program: learn each one hands-on, build the material and train new instructors.</li><li>Lead school projects with principals and teachers.</li></ul></div></div>
+    <div class="job"><span class="when">2022 to 2025</span><div><h3>Private tutor</h3><p class="muted" style="margin:2px 0 8px">Limudnaim, part-time</p><p>Tutored high-school and first and second-year university students in physics and math while studying full-time.</p></div></div>
   </div>
-</footer>
+  <div>
+    <h2 style="margin-bottom:8px">Education</h2>
+    <div class="job"><span class="when">2019 to 2026</span><div><h3>B.Sc. in Electrical Engineering</h3><p class="muted" style="margin:2px 0 8px">Technion, Israel Institute of Technology, Haifa</p>
+      <p>Tracks: VLSI and Chips, Energy and Power Systems, Machine Learning and Intelligent Systems.</p>
+      <p>Relevant courses: Analog Circuit Design (94), EE Lab 3 (94), Electronic Circuits (86), Intro to VLSI, Formal Verification of Hardware, Physical Electronics, Digital Systems and Computer Structure, Switched-Mode Power Converters, Intro to Robotics.</p></div></div>
+  </div>
+</div></section>
 
+<section class="band proj" id="skills"><div class="wrap">
+  <h2 style="margin-bottom:20px">Skills</h2>
+  <div class="skills">
+    <div><h3>EDA and simulation</h3><p>Cadence Virtuoso (schematic, layout, DRC/LVS, PEX), Cadence JasperGold, Spectre, LTspice, OrCAD Capture</p></div>
+    <div><h3>HDL and verification</h3><p>Verilog, SystemVerilog, SystemVerilog Assertions, formal verification</p></div>
+    <div><h3>Programming</h3><p>Python, Tcl, Bash, MATLAB, C, Assembly, Linux (Ubuntu), AI coding tools such as Claude Code</p></div>
+    <div><h3>Lab and languages</h3><p>Oscilloscopes, signal generators, power supplies, multimeters. Arabic (native), Hebrew and English (high proficiency).</p></div>
+  </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap cols">
+  <div><h2>Contact</h2><p>Email is the fastest way to reach me.</p><a class="mail" href="mailto:admohammadsul@gmail.com">admohammadsul@gmail.com</a></div>
+  <div><div class="pads" style="margin-top:8px">
+    <a class="pad main" href="Mohammad_Suleiman_CV.pdf">Download CV</a>
+    <a class="pad" href="https://www.linkedin.com/in/mohammad-suleiman-128014279/">LinkedIn</a>
+    <a class="pad" href="https://github.com/mosuleima">GitHub</a></div>
+    <p class="muted" style="margin-top:18px;font-size:15px">Mashhad, Israel. The die above is a drawing of this portfolio, not a real chip.</p></div>
+</div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const B=[
+ {id:'cp',name:'Charge pump',c:'--m1',x:130,y:130,w:400,h:350,d:.15},
+ {id:'ota',name:'Analog OTAs',c:'--diff',x:550,y:130,w:320,h:280,d:.3},
+ {id:'boost',name:'Boost converter',c:'--m2',x:550,y:430,w:320,h:250,d:.45},
+ {id:'fv',name:'Formal verification',c:'--poly',x:130,y:500,w:400,h:180,d:.6},
+ {id:'lab',name:'Lab bench',c:'--nw',x:130,y:700,w:250,h:170,d:.75},
+ {id:'ytek',name:'Ytek robotics',c:'--ink',x:400,y:700,w:470,h:170,d:.9}];
+const key={cp:'Charge-pump voltage doubler',ota:'Analog IC design labs',boost:'5 V to 50 V boost converter',fv:'RTL formal verification',lab:'Hardware lab projects',ytek:'Ytek Technologies'};
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+const defs=document.getElementById('defs'),ring=document.getElementById('ring'),wires=document.getElementById('wires'),blocks=document.getElementById('blocks');
+const cols=['--m1','--diff','--m2','--poly','--nw','--ink'];
+cols.forEach((c,i)=>{const p=el('pattern',{id:'h'+i,width:14,height:14,patternUnits:'userSpaceOnUse',patternTransform:'rotate('+(i%2?-45:45)+')'},defs);el('line',{x1:0,y1:0,x2:0,y2:14,style:'stroke:var('+c+');stroke-width:3'},p)});
+const hat=c=>'url(#h'+cols.indexOf(c)+')';
+/* seal ring and pads */
+el('rect',{x:16,y:16,width:968,height:968,class:'ol',pathLength:1,style:'stroke:var(--ink);--d:0s'},ring);
+el('rect',{x:30,y:30,width:940,height:940,class:'ol',pathLength:1,style:'stroke:var(--m2);stroke-width:1.2;--d:.05s'},ring);
+const contact=new Set(['b2','b4','b6','b8']);
+for(const side of ['t','r','b','l'])for(let i=0;i<10;i++){
+ const pos=95+i*85,s=46,o=50;let x,y;
+ if(side==='t'){x=pos;y=o}else if(side==='b'){x=pos;y=1000-o-s}else if(side==='l'){x=o;y=pos}else{x=1000-o-s;y=pos}
+ const red=contact.has(side+i);const g=el('g',{class:'fade',style:'--d:'+(i*.02)+'s'},ring);
+ el('rect',{x,y,width:s,height:s,fill:red?hat('--poly'):hat('--m1'),style:'stroke:var('+(red?'--poly':'--m1')+');stroke-width:2'},g);
+ el('rect',{x:x+9,y:y+9,width:s-18,height:s-18,fill:'none',style:'stroke:var(--ink);stroke-width:1.2'},g);}
+/* routing in the channels between blocks */
+[['M96 300H130',.2],['M530 250H540V560H550',.35],['M330 480V500',.5],['M710 410V430',.55],['M530 590H540V785H550',.7],['M255 680V700',.8],['M380 785H400',.85],['M904 270H870',.4],['M904 560H870',.5],['M640 870V904',.95],['M290 870V904',.9],['M96 628H130',.6]]
+ .forEach(([d,t])=>el('path',{d,class:'wire',pathLength:1,style:'--d:'+t+'s'},wires));
+/* blocks */
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+B.forEach(b=>{
+ const a=el('a',{href:'#'+b.id,class:'blk','aria-label':key[b.id]},blocks);
+ const g=el('g',{},a);
+ el('rect',{x:b.x,y:b.y,width:b.w,height:b.h,fill:hat(b.c),class:'hat'},g);
+ const det=el('g',{class:'fade',style:'--d:'+b.d+'s'},g);
+ const C='var('+b.c+')';
+ if(b.id==='cp'){
+  [[150,200],[340,200]].forEach(([x,y])=>{el('rect',{x,y,width:170,height:120,fill:hat('--m2'),style:'stroke:var(--m2);stroke-width:3'},det);el('rect',{x:x+12,y:y+12,width:146,height:96,fill:'none',style:'stroke:var(--m1);stroke-width:2'},det)});
+  for(let k=0;k<2;k++){const x=150+k*190,y=345;el('rect',{x,y,width:170,height:90,fill:'none',style:'stroke:var(--diff);stroke-width:3'},det);for(let f=0;f<9;f++)el('rect',{x:x+10+f*18,y:y-10,width:6,height:110,style:'fill:var(--poly)'},det)}}
+ if(b.id==='ota'){
+  const rows=[['D','A','B','B','A','D'],['D','B','A','A','B','D'],['D','A','A','B','B','D']];
+  rows.forEach((r,j)=>r.forEach((t,i)=>{const x=575+i*47,y=200+j*62;el('rect',{x,y,width:36,height:46,fill:t==='D'?'none':(t==='A'?'var(--diff)':'var(--m1)'),'fill-opacity':.85,style:'stroke:var('+(t==='D'?'--muted':(t==='A'?'--diff':'--m1'))+');stroke-width:2'+(t==='D'?';stroke-dasharray:5 4':'')},det)}))}
+ if(b.id==='boost'){
+  el('path',{d:'M644 596 h90 v-70 h-92 v84 h106 v-98 h-120 v112 h134 v-126',fill:'none',style:'stroke:var(--m2);stroke-width:8;stroke-linejoin:miter'},det);
+  for(let k=0;k<3;k++){const x=790+k*24;el('rect',{x,y:500,width:16,height:160,style:'fill:var(--m2);opacity:.85'},det);for(let v=0;v<7;v++)el('rect',{x:x+4,y:508+v*21,width:8,height:8,style:'fill:var(--paper)'},det)}}
+ if(b.id==='fv'){
+  for(let r=0;r<4;r++){let x=145;const y=555+r*30;el('line',{x1:140,y1:y+24,x2:520,y2:y+24,style:'stroke:var(--m1);stroke-width:2'},det);while(x<505){const w=Math.min(14+Math.floor(rnd()*30),510-x);el('rect',{x,y,width:w-3,height:22,style:'fill:var('+(rnd()<.5?'--poly':'--m1')+');opacity:.55'},det);x+=w}}
+  el('path',{d:'M402 612l22 22m0-22l-22 22',style:'stroke:var(--poly);stroke-width:6;stroke-linecap:round'},det);
+  el('circle',{cx:413,cy:623,r:22,fill:'none',style:'stroke:var(--poly);stroke-width:3'},det)}
+ if(b.id==='lab'){
+  for(let k=0;k<5;k++)el('line',{x1:150,y1:770+k*22,x2:360,y2:770+k*22,style:'stroke:var(--rule);stroke-width:2'},det);
+  let p='M150 840';for(let x=0;x<=210;x+=3){const t=x/210;p+=' L'+(150+x)+' '+(840-(t<.12?0:62*(1-Math.exp(-(t-.12)*9)*Math.cos((t-.12)*38))))}
+  el('path',{d:p,fill:'none',style:'stroke:var(--poly);stroke-width:4'},det)}
+ if(b.id==='ytek'){
+  const heart=['01010','11111','11111','01110','00100'];
+  heart.forEach((r,j)=>[...r].forEach((v,i)=>el('rect',{x:430+i*24,y:772+j*18,width:14,height:12,rx:2,style:'fill:var('+(v==='1'?'--poly':'--rule')+')'},det)));
+  [[625,826],[715,826]].forEach(([cx,cy])=>{el('circle',{cx,cy,r:32,fill:'none',style:'stroke:var(--ink);stroke-width:6'},det);el('circle',{cx,cy,r:10,style:'fill:var(--ink)'},det)});
+  el('rect',{x:595,y:770,width:150,height:28,fill:hat('--m1'),style:'stroke:var(--m1);stroke-width:3'},det)}
+ el('rect',{x:b.x,y:b.y,width:b.w,height:b.h,class:'ol',pathLength:1,style:'stroke:'+C+';--d:'+b.d+'s'},g);
+ const t=el('text',{x:b.x+16,y:b.y+44,class:'lbl fade',style:'--d:'+b.d+'s'},g);t.textContent=b.name;
+ a.addEventListener('click',e=>{e.preventDefault();const sec=document.getElementById(b.id);if(sec){sec.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});try{history.replaceState(null,'','#'+b.id)}catch(_){}}});
+});
+document.getElementById('keyList').innerHTML=B.map(b=>'<li><a href="#'+b.id+'"><span class="sw" style="--c:var('+b.c+')"></span>'+key[b.id]+'</a></li>').join('');
+
+/* charge pump stepper */
+const st=[
+ {k:'Theory',eff:91,v:'2.18 V',i:'220 mA',rp:'24.4 mV',n:'Hand analysis of the ideal doubler with the 10 Ω load.'},
+ {k:'Ideal switches',eff:94.7,v:'2.20 V',i:'218 mA',rp:'22 mV',n:'LTspice with ideal switches confirmed the equations before any transistor was drawn.'},
+ {k:'Transistors',eff:81,v:'2.09 V',i:'40 mA',rp:'10.8 mV',n:'Real switches add on-resistance and switching loss. This is where the level shifter, clean non-overlapping phases and N-well biasing became necessary.'},
+ {k:'Post-layout',eff:73,v:'2.07 V',i:'36 mA',rp:'10.5 mV',n:'Extraction added the parasitic resistance of the pump capacitors and routing, an estimated 8 to 12% extra loss depending on load and frequency.'}];
+let cur=3;
+const stepsEl=document.getElementById('steps'),barsEl=document.getElementById('bars'),noteEl=document.getElementById('note'),tb=document.querySelector('#cpTable tbody');
+stepsEl.innerHTML=st.map((x,i)=>'<button type="button" data-i="'+i+'">'+x.k+'</button>').join('');
+tb.innerHTML=[['Output voltage','v'],['Output current','i'],['Efficiency','eff'],['Output ripple','rp']].map(([l,f])=>'<tr><td>'+l+'</td>'+st.map((x,i)=>'<td class="n" data-c="'+i+'">'+(f==='eff'?x.eff+'%':x[f])+'</td>').join('')+'</tr>').join('');
+function paint(){
+ stepsEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===cur));
+ barsEl.innerHTML=st.map((x,i)=>'<div class="bar'+(i===cur?' on':'')+'"><span>'+x.k+'</span><div class="t"><div class="f" style="width:'+x.eff+'%"></div></div><b>'+x.eff+'%</b></div>').join('');
+ noteEl.textContent=st[cur].n;
+ tb.querySelectorAll('td[data-c]').forEach(td=>td.style.background=+td.dataset.c===cur?'color-mix(in srgb,var(--m1) 14%,transparent)':'');}
+stepsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;paint()}});
+paint();
+
+/* boost gain explorer */
+const svg=document.getElementById('gsvg'),duty=document.getElementById('duty'),vout=document.getElementById('vout'),gt=document.getElementById('gainTxt');
+const G=d=>(1+3*d)/(1-d),D0=9/13,DMIN=.3,DMAX=.92,GMAX=40;
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+ const m={l:44,r:16,t:14,b:38},x=d=>m.l+(d-DMIN)/(DMAX-DMIN)*(W-m.l-m.r),y=g=>H-m.b-Math.min(g,GMAX)/GMAX*(H-m.t-m.b);
+ const d=+duty.value;let h='';
+ const yt=W<520?[0,20,40]:[0,10,20,30,40];
+ yt.forEach(g=>{h+='<line x1="'+m.l+'" x2="'+(W-m.r)+'" y1="'+y(g)+'" y2="'+y(g)+'" style="stroke:var(--rule)"/><text x="'+(m.l-8)+'" y="'+(y(g)+5)+'" text-anchor="end">'+g+'</text>'});
+ (W<520?[.3,.6,.9]:[.3,.4,.5,.6,.7,.8,.9]).forEach(v=>{h+='<text x="'+x(v)+'" y="'+(H-12)+'" text-anchor="middle">'+v.toFixed(1)+'</text>'});
+ let p='';for(let v=DMIN;v<=DMAX+1e-9;v+=.002){if(G(v)>GMAX)break;p+=(p?'L':'M')+x(v).toFixed(1)+' '+y(G(v)).toFixed(1)}
+ h+='<path d="'+p+'" fill="none" style="stroke:var(--m2);stroke-width:3"/>';
+ h+='<line x1="'+x(D0)+'" x2="'+x(D0)+'" y1="'+y(0)+'" y2="'+y(10)+'" style="stroke:var(--ink);stroke-dasharray:4 4"/><circle cx="'+x(D0)+'" cy="'+y(10)+'" r="5" style="fill:var(--ink)"/>';
+ h+='<text x="'+(x(D0)-10)+'" y="'+(y(10)-12)+'" text-anchor="end">10× at D = 9/13</text>';
+ if(G(d)<=GMAX)h+='<circle cx="'+x(d)+'" cy="'+y(G(d))+'" r="8" style="fill:var(--m2);stroke:var(--soft);stroke-width:3"/>';
+ svg.innerHTML=h;}
+function upd(){const d=+duty.value,g=G(d);vout.textContent=(5*g).toFixed(1)+' V';gt.textContent='gain '+g.toFixed(1)+' at D = '+d.toFixed(3)+(g>GMAX?' (off the chart)':'');duty.setAttribute('aria-valuetext','D '+d.toFixed(3)+', output '+(5*g).toFixed(1)+' volts');draw()}
+duty.addEventListener('input',upd);
+document.getElementById('dset').addEventListener('click',()=>{duty.value=D0;upd()});
+const ro=new ResizeObserver(draw);ro.observe(svg);
+upd();
+}
+</script>
 </body>
 </html>
